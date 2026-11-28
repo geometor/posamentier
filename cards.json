@@ -1,0 +1,728 @@
+{
+  "schema": "photon.card.v1",
+  "site": {
+    "org": "geometor",
+    "org_name": "GEOMETOR",
+    "repo": "posamentier",
+    "repo_name": "posamentier",
+    "title": "Alfred S. Posamentier & Ingmar Lehmann",
+    "base_url": "https://geometor.github.io/posamentier",
+    "github_url": "https://github.com/geometor/posamentier",
+    "emblem": "https://geometor.github.io/posamentier/_static/medallion.svg"
+  },
+  "cards": {
+    "about/index": {
+      "id": "about/index",
+      "docname": "about/index",
+      "type": "article",
+      "title": "About",
+      "url": "https://geometor.github.io/posamentier/about/",
+      "description": "geometor.posamentier is developed and maintained by phiarchitect as part of the GEOMETOR organization.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/posamentier/_static/medallion.svg",
+      "image_alt": "About"
+    },
+    "bibliography": {
+      "id": "bibliography",
+      "docname": "bibliography",
+      "type": "article",
+      "title": "Bibliography",
+      "url": "https://geometor.github.io/posamentier/bibliography.html",
+      "description": "Alfred S. Posamentier & Ingmar Lehmann, The Glorious Golden Ratio.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/posamentier/_static/medallion.svg",
+      "image_alt": "Bibliography",
+      "labels": [
+        "bibliography",
+        "cite-primary-work"
+      ]
+    },
+    "catalog/01-constructions/index": {
+      "id": "catalog/01-constructions/index",
+      "docname": "catalog/01-constructions/index",
+      "type": "collection",
+      "title": "I. Sixteen Golden Ratio Constructions",
+      "url": "https://geometor.github.io/posamentier/catalog/01-constructions/",
+      "description": "Sixteen exact straightedge-and-compass and Mascheroni circle constructions of the Golden Ratio (POS-1.01 through POS-1.16) with calibrated .euclid-graphic SVGs.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/posamentier/_static/medallion.svg",
+      "image": "https://geometor.github.io/posamentier/catalog/01-constructions/pos-1-01.svg",
+      "image_alt": "POS-1.01 — Classical Square Side-Midpoint Arc Extension"
+    },
+    "catalog/01-constructions/pos-1-01": {
+      "id": "catalog/01-constructions/pos-1-01",
+      "docname": "catalog/01-constructions/pos-1-01",
+      "type": "construction",
+      "title": "POS-1.01 · Classical Square Side-Midpoint Arc Extension",
+      "url": "https://geometor.github.io/posamentier/catalog/01-constructions/pos-1-01.html",
+      "description": "Field: Q(phi) | Classification: Equivalent | Concordance: GC-01.01 · KNOTT-1.1 · HUNT-02.01 · Euclid II.11",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/posamentier/_static/medallion.svg",
+      "image": "https://geometor.github.io/posamentier/catalog/01-constructions/pos-1-01.svg",
+      "image_alt": "POS-1.01 — Classical Square Side-Midpoint Arc Extension"
+    },
+    "catalog/01-constructions/pos-1-02": {
+      "id": "catalog/01-constructions/pos-1-02",
+      "docname": "catalog/01-constructions/pos-1-02",
+      "type": "construction",
+      "title": "POS-1.02 · 1:2:sqrt(5) Right-Triangle Hypotenuse Arc Transfer",
+      "url": "https://geometor.github.io/posamentier/catalog/01-constructions/pos-1-02.html",
+      "description": "Field: Q(phi) | Classification: Equivalent | Concordance: GC-01.02 · KNOTT-1.1 · HUNT-02.02 · Euclid VI.30",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/posamentier/_static/medallion.svg",
+      "image": "https://geometor.github.io/posamentier/catalog/01-constructions/pos-1-02.svg",
+      "image_alt": "POS-1.02 — 1:2:sqrt(5) Right-Triangle Hypotenuse Arc Transfer"
+    },
+    "catalog/01-constructions/pos-1-03": {
+      "id": "catalog/01-constructions/pos-1-03",
+      "docname": "catalog/01-constructions/pos-1-03",
+      "type": "construction",
+      "title": "POS-1.03 · 1x3 Three-Square Grid Angle Bisector Section",
+      "url": "https://geometor.github.io/posamentier/catalog/01-constructions/pos-1-03.html",
+      "description": "Field: Q(phi) | Classification: Net-New | Concordance: Cousin of GC-03.04 · Euclid VI.3",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/posamentier/_static/medallion.svg",
+      "image": "https://geometor.github.io/posamentier/catalog/01-constructions/pos-1-03.svg",
+      "image_alt": "POS-1.03 — 1x3 Three-Square Grid Angle Bisector Section"
+    },
+    "catalog/01-constructions/pos-1-04": {
+      "id": "catalog/01-constructions/pos-1-04",
+      "docname": "catalog/01-constructions/pos-1-04",
+      "type": "construction",
+      "title": "POS-1.04 · 1x2 Double-Square Shared-Midpoint Diagonal Circle",
+      "url": "https://geometor.github.io/posamentier/catalog/01-constructions/pos-1-04.html",
+      "description": "Field: Q(phi) | Classification: Variant | Concordance: GC-03.01 · KNOTT-1.2",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/posamentier/_static/medallion.svg",
+      "image": "https://geometor.github.io/posamentier/catalog/01-constructions/pos-1-04.svg",
+      "image_alt": "POS-1.04 — 1x2 Double-Square Shared-Midpoint Diagonal Circle"
+    },
+    "catalog/01-constructions/pos-1-05": {
+      "id": "catalog/01-constructions/pos-1-05",
+      "docname": "catalog/01-constructions/pos-1-05",
+      "type": "construction",
+      "title": "POS-1.05 · Unit Square Extended-Side Semicircle Through Opposite Vertex",
+      "url": "https://geometor.github.io/posamentier/catalog/01-constructions/pos-1-05.html",
+      "description": "Field: Q(phi) | Classification: Variant | Concordance: GC-01.01 · Euclid III.31, VI.8",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/posamentier/_static/medallion.svg",
+      "image": "https://geometor.github.io/posamentier/catalog/01-constructions/pos-1-05.svg",
+      "image_alt": "POS-1.05 — Unit Square Extended-Side Semicircle Through Opposite Vertex"
+    },
+    "catalog/01-constructions/pos-1-06": {
+      "id": "catalog/01-constructions/pos-1-06",
+      "docname": "catalog/01-constructions/pos-1-06",
+      "type": "construction",
+      "title": "POS-1.06 · George Odom’s Inscribed Equilateral Triangle Midline Chord",
+      "url": "https://geometor.github.io/posamentier/catalog/01-constructions/pos-1-06.html",
+      "description": "Field: Q(sqrt(3), phi) | Classification: Equivalent | Concordance: GC-02.01 · Euclid III.35 · George Odom",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/posamentier/_static/medallion.svg",
+      "image": "https://geometor.github.io/posamentier/catalog/01-constructions/pos-1-06.svg",
+      "image_alt": "POS-1.06 — George Odom's Inscribed Equilateral Triangle Midline Chord"
+    },
+    "catalog/01-constructions/pos-1-07": {
+      "id": "catalog/01-constructions/pos-1-07",
+      "docname": "catalog/01-constructions/pos-1-07",
+      "type": "construction",
+      "title": "POS-1.07 · 2:sqrt(5):sqrt(5) Isosceles Triangle Incircle Altitude Section",
+      "url": "https://geometor.github.io/posamentier/catalog/01-constructions/pos-1-07.html",
+      "description": "Field: Q(phi) | Classification: Net-New | Concordance: Cousin of GC-03.06 · Euclid IV.4",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/posamentier/_static/medallion.svg",
+      "image": "https://geometor.github.io/posamentier/catalog/01-constructions/pos-1-07.svg",
+      "image_alt": "POS-1.07 — 2:sqrt(5):sqrt(5) Isosceles Triangle Incircle Altitude Section"
+    },
+    "catalog/01-constructions/pos-1-08": {
+      "id": "catalog/01-constructions/pos-1-08",
+      "docname": "catalog/01-constructions/pos-1-08",
+      "type": "construction",
+      "title": "POS-1.08 · Unit Square Diagonal Circle & Equilateral Hybrid Locus",
+      "url": "https://geometor.github.io/posamentier/catalog/01-constructions/pos-1-08.html",
+      "description": "Field: Q(sqrt(2), sqrt(3), phi) | Classification: Net-New | Concordance: Quadratic circle–circle radical locus",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/posamentier/_static/medallion.svg",
+      "image": "https://geometor.github.io/posamentier/catalog/01-constructions/pos-1-08.svg",
+      "image_alt": "POS-1.08 — Unit Square Diagonal Circle & Equilateral Hybrid Locus"
+    },
+    "catalog/01-constructions/pos-1-09": {
+      "id": "catalog/01-constructions/pos-1-09",
+      "docname": "catalog/01-constructions/pos-1-09",
+      "type": "construction",
+      "title": "POS-1.09 · Circle Unit Chord & Equal External Tangent Secant Cut",
+      "url": "https://geometor.github.io/posamentier/catalog/01-constructions/pos-1-09.html",
+      "description": "Field: Q(phi) | Classification: Net-New | Concordance: Dual of GC-06.01 · Euclid III.36",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/posamentier/_static/medallion.svg",
+      "image": "https://geometor.github.io/posamentier/catalog/01-constructions/pos-1-09.svg",
+      "image_alt": "POS-1.09 — Circle Unit Chord & Equal External Tangent Secant Cut"
+    },
+    "catalog/01-constructions/pos-1-10": {
+      "id": "catalog/01-constructions/pos-1-10",
+      "docname": "catalog/01-constructions/pos-1-10",
+      "type": "construction",
+      "title": "POS-1.10 · Huntley’s 3-4-5 Right-Triangle Angle Bisector Circle",
+      "url": "https://geometor.github.io/posamentier/catalog/01-constructions/pos-1-10.html",
+      "description": "Field: Q(phi) | Classification: Equivalent | Concordance: GC-04.01 · HUNT-03.01 · H. E. Huntley · Euclid VI.3",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/posamentier/_static/medallion.svg",
+      "image": "https://geometor.github.io/posamentier/catalog/01-constructions/pos-1-10.svg",
+      "image_alt": "POS-1.10 — Huntley's 3-4-5 Right-Triangle Angle Bisector Circle"
+    },
+    "catalog/01-constructions/pos-1-11": {
+      "id": "catalog/01-constructions/pos-1-11",
+      "docname": "catalog/01-constructions/pos-1-11",
+      "type": "construction",
+      "title": "POS-1.11 · Three Concentric Circles (r = 1, 2, 4) Secant-Tangent Transversal",
+      "url": "https://geometor.github.io/posamentier/catalog/01-constructions/pos-1-11.html",
+      "description": "Field: Q(phi) | Classification: Variant | Concordance: GC-06.02 · Power-of-point radial scaling",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/posamentier/_static/medallion.svg",
+      "image": "https://geometor.github.io/posamentier/catalog/01-constructions/pos-1-11.svg",
+      "image_alt": "POS-1.11 — Three Concentric Circles (r = 1, 2, 4) Secant-Tangent Transversal"
+    },
+    "catalog/01-constructions/pos-1-12": {
+      "id": "catalog/01-constructions/pos-1-12",
+      "docname": "catalog/01-constructions/pos-1-12",
+      "type": "construction",
+      "title": "POS-1.12 · Three Adjacent Congruent Unit Circles Outer Secant",
+      "url": "https://geometor.github.io/posamentier/catalog/01-constructions/pos-1-12.html",
+      "description": "Field: Q(phi) | Classification: Variant | Concordance: GC-06.04 · 1:2:sqrt(5) center-line transversal",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/posamentier/_static/medallion.svg",
+      "image": "https://geometor.github.io/posamentier/catalog/01-constructions/pos-1-12.svg",
+      "image_alt": "POS-1.12 — Three Adjacent Congruent Unit Circles Outer Secant"
+    },
+    "catalog/01-constructions/pos-1-13": {
+      "id": "catalog/01-constructions/pos-1-13",
+      "docname": "catalog/01-constructions/pos-1-13",
+      "type": "construction",
+      "title": "POS-1.13 · Three Mutually Tangent Circles Inscribed in a Semicircle",
+      "url": "https://geometor.github.io/posamentier/catalog/01-constructions/pos-1-13.html",
+      "description": "Field: Q(phi) | Classification: Equivalent | Concordance: GC-06.07 · Descartes / Soddy Sangaku quadratic",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/posamentier/_static/medallion.svg",
+      "image": "https://geometor.github.io/posamentier/catalog/01-constructions/pos-1-13.svg",
+      "image_alt": "POS-1.13 — Three Mutually Tangent Circles Inscribed in a Semicircle"
+    },
+    "catalog/01-constructions/pos-1-14": {
+      "id": "catalog/01-constructions/pos-1-14",
+      "docname": "catalog/01-constructions/pos-1-14",
+      "type": "construction",
+      "title": "POS-1.14 · Hans Walser’s Coordinate-Grid Radical Circles (r = 1 and r = 3)",
+      "url": "https://geometor.github.io/posamentier/catalog/01-constructions/pos-1-14.html",
+      "description": "Field: Q(phi) | Classification: Net-New | Concordance: Hans Walser · walser-2001",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/posamentier/_static/medallion.svg",
+      "image": "https://geometor.github.io/posamentier/catalog/01-constructions/pos-1-14.svg",
+      "image_alt": "POS-1.14 — Hans Walser's Coordinate-Grid Radical Circles (r = 1 and r = 3)"
+    },
+    "catalog/01-constructions/pos-1-15": {
+      "id": "catalog/01-constructions/pos-1-15",
+      "docname": "catalog/01-constructions/pos-1-15",
+      "type": "construction",
+      "title": "POS-1.15 · Right-Triangle Two-Arc Radical Leg Difference",
+      "url": "https://geometor.github.io/posamentier/catalog/01-constructions/pos-1-15.html",
+      "description": "Field: Q(phi) | Classification: Variant | Concordance: GC-01.02 · HUNT-02.02",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/posamentier/_static/medallion.svg",
+      "image": "https://geometor.github.io/posamentier/catalog/01-constructions/pos-1-15.svg",
+      "image_alt": "POS-1.15 — Right-Triangle Two-Arc Radical Leg Difference"
+    },
+    "catalog/01-constructions/pos-1-16": {
+      "id": "catalog/01-constructions/pos-1-16",
+      "docname": "catalog/01-constructions/pos-1-16",
+      "type": "construction",
+      "title": "POS-1.16 · Mascheroni / Hofstetter Compass-Only Circle Construction",
+      "url": "https://geometor.github.io/posamentier/catalog/01-constructions/pos-1-16.html",
+      "description": "Field: Q(phi) | Classification: Equivalent | Concordance: GC-01.05 · Kurt Hofstetter",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/posamentier/_static/medallion.svg",
+      "image": "https://geometor.github.io/posamentier/catalog/01-constructions/pos-1-16.svg",
+      "image_alt": "POS-1.16 — Mascheroni / Hofstetter Compass-Only Circle Construction"
+    },
+    "catalog/02-golden-figures-and-facts/fibonacci-lucas-properties": {
+      "id": "catalog/02-golden-figures-and-facts/fibonacci-lucas-properties",
+      "docname": "catalog/02-golden-figures-and-facts/fibonacci-lucas-properties",
+      "type": "fact",
+      "title": "Numerical Value & Algebraic Properties (Ch. 3)",
+      "url": "https://geometor.github.io/posamentier/catalog/02-golden-figures-and-facts/fibonacci-lucas-properties.html",
+      "description": "Source Locus: Chapter 3 (pp. 49–80 · Proofs pp. 305–311) · Verifier: geometor.posamentier.formulas",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/posamentier/_static/medallion.svg",
+      "image_alt": "Numerical Value & Algebraic Properties (Ch. 3)"
+    },
+    "catalog/02-golden-figures-and-facts/golden-figures": {
+      "id": "catalog/02-golden-figures-and-facts/golden-figures",
+      "docname": "catalog/02-golden-figures-and-facts/golden-figures",
+      "type": "fact",
+      "title": "Golden Geometric Figures (Ch. 4)",
+      "url": "https://geometor.github.io/posamentier/catalog/02-golden-figures-and-facts/golden-figures.html",
+      "description": "Golden rectangles, whirling squares, POS-4.01 semicircle square section, golden triangles/gnomons, paper-knot pentagon, golden ellipse, and Golden Cuboid.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/posamentier/_static/medallion.svg",
+      "image": "https://geometor.github.io/posamentier/catalog/02-golden-figures-and-facts/pos-4-01.svg",
+      "image_alt": "POS-4.01 — Semicircle on Square Side Cutting Midpoint-Diagonal"
+    },
+    "catalog/02-golden-figures-and-facts/index": {
+      "id": "catalog/02-golden-figures-and-facts/index",
+      "docname": "catalog/02-golden-figures-and-facts/index",
+      "type": "collection",
+      "title": "II. Golden Figures, Facts & Appearances",
+      "url": "https://geometor.github.io/posamentier/catalog/02-golden-figures-and-facts/",
+      "description": "Geometric facts, algebraic properties, Kepler’s triangle, golden figures, unexpected appearances, phyllotaxis, and fractals from Chapters 2–7 of The Glorious Golden Ratio.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/posamentier/_static/medallion.svg",
+      "image": "https://geometor.github.io/posamentier/catalog/02-golden-figures-and-facts/kepler-triangle.svg",
+      "image_alt": "Kepler's Golden Right Triangle 1 : sqrt(phi) : phi"
+    },
+    "catalog/02-golden-figures-and-facts/kepler-triangle": {
+      "id": "catalog/02-golden-figures-and-facts/kepler-triangle",
+      "docname": "catalog/02-golden-figures-and-facts/kepler-triangle",
+      "type": "fact",
+      "title": "Kepler’s Golden Right Triangle (Ch. 2)",
+      "url": "https://geometor.github.io/posamentier/catalog/02-golden-figures-and-facts/kepler-triangle.html",
+      "description": "Historical Locus: Chapter 2 (pp. 39–48) · Cross-Links: Euclid I.47, Euclid II.11",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/posamentier/_static/medallion.svg",
+      "image": "https://geometor.github.io/posamentier/catalog/02-golden-figures-and-facts/kepler-triangle.svg",
+      "image_alt": "Kepler's Golden Right Triangle 1 : sqrt(phi) : phi"
+    },
+    "catalog/02-golden-figures-and-facts/phyllotaxis-and-fractals": {
+      "id": "catalog/02-golden-figures-and-facts/phyllotaxis-and-fractals",
+      "docname": "catalog/02-golden-figures-and-facts/phyllotaxis-and-fractals",
+      "type": "fact",
+      "title": "The Plant Kingdom & Golden Fractals (Ch. 6 & Ch. 7)",
+      "url": "https://geometor.github.io/posamentier/catalog/02-golden-figures-and-facts/phyllotaxis-and-fractals.html",
+      "description": "Golden Angle phyllotaxis (Ch. 6) and self-similar Golden Fractal Tree and Sierpinski-Pentagon scaling factors (Ch. 7).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/posamentier/_static/medallion.svg",
+      "image_alt": "The Plant Kingdom & Golden Fractals (Ch. 6 & Ch. 7)"
+    },
+    "catalog/02-golden-figures-and-facts/unexpected-appearances": {
+      "id": "catalog/02-golden-figures-and-facts/unexpected-appearances",
+      "docname": "catalog/02-golden-figures-and-facts/unexpected-appearances",
+      "type": "fact",
+      "title": "Unexpected Appearances of the Golden Ratio (Ch. 5)",
+      "url": "https://geometor.github.io/posamentier/catalog/02-golden-figures-and-facts/unexpected-appearances.html",
+      "description": "Star of David hexagram golden chord section (POS-5.01), similar triangles on triangle sides, 64=65 Cassini dissection, Pascal shallow diagonals, and random walks.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/posamentier/_static/medallion.svg",
+      "image": "https://geometor.github.io/posamentier/catalog/02-golden-figures-and-facts/pos-5-01.svg",
+      "image_alt": "POS-5.01 — Star of David Hexagram Inscribed Circle Golden Chord Section"
+    },
+    "catalog/03-triangle-and-circle-gems/ceva-menelaus-stewart": {
+      "id": "catalog/03-triangle-and-circle-gems/ceva-menelaus-stewart",
+      "docname": "catalog/03-triangle-and-circle-gems/ceva-menelaus-stewart",
+      "type": "theorem",
+      "title": "Ceva, Menelaus, Stewart & Angle Bisectors",
+      "url": "https://geometor.github.io/posamentier/catalog/03-triangle-and-circle-gems/ceva-menelaus-stewart.html",
+      "description": "Ceva’s concurrency theorem, Menelaus’s collinearity theorem, Stewart’s cevian length theorem, and the Angle Bisector Theorem.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/posamentier/_static/medallion.svg",
+      "image_alt": "Ceva, Menelaus, Stewart & Angle Bisectors"
+    },
+    "catalog/03-triangle-and-circle-gems/index": {
+      "id": "catalog/03-triangle-and-circle-gems/index",
+      "docname": "catalog/03-triangle-and-circle-gems/index",
+      "type": "collection",
+      "title": "III. Triangle & Circle Geometry Gems",
+      "url": "https://geometor.github.io/posamentier/catalog/03-triangle-and-circle-gems/",
+      "description": "Classical triangle centers, Euler line, Nine-Point Circle, Ceva, Menelaus, Stewart, Ptolemy, Brahmagupta, and Morley’s trisector theorem cross-linked to elements and etc.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/posamentier/_static/medallion.svg",
+      "image": "https://geometor.github.io/posamentier/catalog/03-triangle-and-circle-gems/euler-nine-point.svg",
+      "image_alt": "Euler Line and Nine-Point Circle on the 13-14-15 Heron Triangle"
+    },
+    "catalog/03-triangle-and-circle-gems/ptolemy-brahmagupta-morley": {
+      "id": "catalog/03-triangle-and-circle-gems/ptolemy-brahmagupta-morley",
+      "docname": "catalog/03-triangle-and-circle-gems/ptolemy-brahmagupta-morley",
+      "type": "theorem",
+      "title": "Ptolemy, Brahmagupta & Morley’s Trisector Theorem",
+      "url": "https://geometor.github.io/posamentier/catalog/03-triangle-and-circle-gems/ptolemy-brahmagupta-morley.html",
+      "description": "Ptolemy’s First and Second Theorems, Brahmagupta’s cyclic quadrilateral area, Parameshvara’s circumradius, and Morley’s Trisector Theorem.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/posamentier/_static/medallion.svg",
+      "image_alt": "Ptolemy, Brahmagupta & Morley’s Trisector Theorem"
+    },
+    "catalog/03-triangle-and-circle-gems/triangle-centers-and-lines": {
+      "id": "catalog/03-triangle-and-circle-gems/triangle-centers-and-lines",
+      "docname": "catalog/03-triangle-and-circle-gems/triangle-centers-and-lines",
+      "type": "theorem",
+      "title": "Triangle Centers, Euler Line & Nine-Point Circle",
+      "url": "https://geometor.github.io/posamentier/catalog/03-triangle-and-circle-gems/triangle-centers-and-lines.html",
+      "description": "Cross-Links: Incenter X(1) · Centroid X(2) · Circumcenter X(3) · Orthocenter X(4) · Nine-Point Center X(5) · Symmedian Point X(6)",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/posamentier/_static/medallion.svg",
+      "image": "https://geometor.github.io/posamentier/catalog/03-triangle-and-circle-gems/euler-nine-point.svg",
+      "image_alt": "Euler Line and Nine-Point Circle on the 13-14-15 Heron Triangle"
+    },
+    "catalog/04-appendix-formulas/classical-theorems-formulas": {
+      "id": "catalog/04-appendix-formulas/classical-theorems-formulas",
+      "docname": "catalog/04-appendix-formulas/classical-theorems-formulas",
+      "type": "formula",
+      "title": "Appendix D · Classical Geometric Theorems & Solids",
+      "url": "https://geometor.github.io/posamentier/catalog/04-appendix-formulas/classical-theorems-formulas.html",
+      "description": "Exact formulas for Ceva, Menelaus, Stewart, Ptolemy, Brahmagupta, Parameshvara, Morley, Kepler’s triangle, and the Golden Cuboid.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/posamentier/_static/medallion.svg",
+      "image_alt": "Appendix D · Classical Geometric Theorems & Solids"
+    },
+    "catalog/04-appendix-formulas/fibonacci-lucas-formulas": {
+      "id": "catalog/04-appendix-formulas/fibonacci-lucas-formulas",
+      "docname": "catalog/04-appendix-formulas/fibonacci-lucas-formulas",
+      "type": "formula",
+      "title": "Appendix B · Fibonacci & Lucas Identities",
+      "url": "https://geometor.github.io/posamentier/catalog/04-appendix-formulas/fibonacci-lucas-formulas.html",
+      "description": "Exact Binet, Lucas, Cassini, d’Ocagne, Catalan, Vajda, summation, Millin series, and Fibonacci-Pythagorean formulas.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/posamentier/_static/medallion.svg",
+      "image_alt": "Appendix B · Fibonacci & Lucas Identities"
+    },
+    "catalog/04-appendix-formulas/golden-ratio-formulas": {
+      "id": "catalog/04-appendix-formulas/golden-ratio-formulas",
+      "docname": "catalog/04-appendix-formulas/golden-ratio-formulas",
+      "type": "formula",
+      "title": "Appendix A · Golden Ratio Formulas (\\phi)",
+      "url": "https://geometor.github.io/posamentier/catalog/04-appendix-formulas/golden-ratio-formulas.html",
+      "description": "Exact algebraic, radical, continued-fraction, power-linearization, and pentagonal trigonometric/spread formulas for phi.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/posamentier/_static/medallion.svg",
+      "image_alt": "Appendix A · Golden Ratio Formulas (\\phi)"
+    },
+    "catalog/04-appendix-formulas/index": {
+      "id": "catalog/04-appendix-formulas/index",
+      "docname": "catalog/04-appendix-formulas/index",
+      "type": "collection",
+      "title": "IV. Appendix of Formulas",
+      "url": "https://geometor.github.io/posamentier/catalog/04-appendix-formulas/",
+      "description": "Exact symbolic SymPy and LaTeX Appendix of Formulas for the Golden Ratio, Fibonacci/Lucas identities, Triangle Centers & Circles, and Classical Geometric Theorems.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/posamentier/_static/medallion.svg",
+      "image_alt": "IV. Appendix of Formulas"
+    },
+    "catalog/04-appendix-formulas/triangle-circle-formulas": {
+      "id": "catalog/04-appendix-formulas/triangle-circle-formulas",
+      "docname": "catalog/04-appendix-formulas/triangle-circle-formulas",
+      "type": "formula",
+      "title": "Appendix C · Triangle Centers, Areas & Circles",
+      "url": "https://geometor.github.io/posamentier/catalog/04-appendix-formulas/triangle-circle-formulas.html",
+      "description": "Exact formulas for Heron area, inradius, circumradius, exradii, Euler OI^2, Nine-Point Circle, medians, angle bisectors, and ETC coordinates.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/posamentier/_static/medallion.svg",
+      "image_alt": "Appendix C · Triangle Centers, Areas & Circles"
+    },
+    "catalog/index": {
+      "id": "catalog/index",
+      "docname": "catalog/index",
+      "type": "book",
+      "title": "Mathematical Catalog",
+      "url": "https://geometor.github.io/posamentier/catalog/",
+      "description": "An exact symbolic mathematical catalog, Euclidean construction taxonomy, geometric facts, and Appendix of Formulas inspired by Posamentier & Lehmann’s The Glorious Golden Ratio.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/posamentier/_static/medallion.svg",
+      "image": "https://geometor.github.io/posamentier/catalog/01-constructions/pos-1-01.svg",
+      "image_alt": "POS-1.01 — Classical Square Side-Midpoint Arc Extension",
+      "facets": {
+        "author": "Alfred S. Posamentier & Ingmar Lehmann · Exact Synthesis by GEOMETOR",
+        "year": "2011",
+        "year_sort": 2011,
+        "year_display": "2011",
+        "edition_year": "2026"
+      },
+      "labels": [
+        "posamentier-catalog"
+      ]
+    },
+    "changelog": {
+      "id": "changelog",
+      "docname": "changelog",
+      "type": "article",
+      "title": "changelog",
+      "url": "https://geometor.github.io/posamentier/changelog.html",
+      "description": "Initialize geometor.posamentier (catalog archetype): Exact symbolic mathematical catalog and concordance inspired by The Glorious Golden Ratio (Alfred S. Posamentier & Ingmar Lehmann).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/posamentier/_static/medallion.svg",
+      "image_alt": "changelog"
+    },
+    "connect": {
+      "id": "connect",
+      "docname": "connect",
+      "type": "section",
+      "title": "Connect",
+      "url": "https://geometor.github.io/posamentier/connect.html",
+      "description": "GEOMETOR is an open-source research and publishing initiative by phi ARCHITECT exploring constructive geometry, the divine proportion, and historical mathematical treatises.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/posamentier/_static/medallion.svg",
+      "image_alt": "Connect",
+      "labels": [
+        "connect"
+      ]
+    },
+    "demos/demo": {
+      "id": "demos/demo",
+      "docname": "demos/demo",
+      "type": "article",
+      "title": "Demo",
+      "url": "https://geometor.github.io/posamentier/demos/demo.html",
+      "description_source": "empty",
+      "emblem": "https://geometor.github.io/posamentier/_static/medallion.svg",
+      "image_alt": "Demo"
+    },
+    "demos/index": {
+      "id": "demos/index",
+      "docname": "demos/index",
+      "type": "article",
+      "title": "Demos",
+      "url": "https://geometor.github.io/posamentier/demos/",
+      "description": "Executable demonstration scripts in demos/:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/posamentier/_static/medallion.svg",
+      "image_alt": "Demos"
+    },
+    "glossary": {
+      "id": "glossary",
+      "docname": "glossary",
+      "type": "article",
+      "title": "Glossary",
+      "url": "https://geometor.github.io/posamentier/glossary.html",
+      "description": "Open-source scholarly and symbolic engineering workspace containing geometor.posamentier.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/posamentier/_static/medallion.svg",
+      "image_alt": "Glossary"
+    },
+    "index": {
+      "id": "index",
+      "docname": "index",
+      "type": "project",
+      "title": "Alfred S. Posamentier & Ingmar Lehmann",
+      "url": "https://geometor.github.io/posamentier/",
+      "description": "Alfred S. Posamentier and Ingmar Lehmann assembled one of the richest modern anthologies of golden-ratio constructions and surprises in The Glorious Golden Ratio (2011). From sixteen distinct ruler-and-compass and Mascheroni constructions…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/posamentier/_static/medallion.svg",
+      "image": "https://geometor.github.io/posamentier/_static/medallion.svg",
+      "image_alt": "Alfred S. Posamentier & Ingmar Lehmann Medallion"
+    },
+    "log/26.319-000000/index": {
+      "id": "log/26.319-000000/index",
+      "docname": "log/26.319-000000/index",
+      "type": "log",
+      "title": "Initialize posamentier (catalog)",
+      "url": "https://geometor.github.io/posamentier/log/26.319-000000/",
+      "description": "Initialized geometor.posamentier (catalog archetype) via clerk init: Exact symbolic mathematical catalog and concordance inspired by The Glorious Golden Ratio (Alfred S. Posamentier & Ingmar Lehmann).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/posamentier/_static/medallion.svg",
+      "image_alt": "Initialize posamentier (catalog)",
+      "facets": {
+        "author": "phiarchitect",
+        "date": "26.319-000000",
+        "tags": [
+          "init",
+          "catalog"
+        ],
+        "categories": [
+          "initialization"
+        ]
+      }
+    },
+    "log/index": {
+      "id": "log/index",
+      "docname": "log/index",
+      "type": "article",
+      "title": "Log",
+      "url": "https://geometor.github.io/posamentier/log/",
+      "description": "Chronological development and research log for geometor.posamentier.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/posamentier/_static/medallion.svg",
+      "image_alt": "Log"
+    },
+    "modules/api/src/geometor/posamentier/__main__/index": {
+      "id": "modules/api/src/geometor/posamentier/__main__/index",
+      "docname": "modules/api/src/geometor/posamentier/__main__/index",
+      "type": "article",
+      "title": "src.geometor.posamentier.__main__",
+      "url": "https://geometor.github.io/posamentier/modules/api/src/geometor/posamentier/__main__/",
+      "description": "Package entry point for python -m geometor.posamentier.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/posamentier/_static/medallion.svg",
+      "image_alt": "src.geometor.posamentier.__main__"
+    },
+    "modules/api/src/geometor/posamentier/app/index": {
+      "id": "modules/api/src/geometor/posamentier/app/index",
+      "docname": "modules/api/src/geometor/posamentier/app/index",
+      "type": "article",
+      "title": "src.geometor.posamentier.app",
+      "url": "https://geometor.github.io/posamentier/modules/api/src/geometor/posamentier/app/",
+      "description": "Command-line interface for geometor.posamentier.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/posamentier/_static/medallion.svg",
+      "image_alt": "src.geometor.posamentier.app"
+    },
+    "modules/api/src/geometor/posamentier/catalog/index": {
+      "id": "modules/api/src/geometor/posamentier/catalog/index",
+      "docname": "modules/api/src/geometor/posamentier/catalog/index",
+      "type": "article",
+      "title": "src.geometor.posamentier.catalog",
+      "url": "https://geometor.github.io/posamentier/modules/api/src/geometor/posamentier/catalog/",
+      "description": "Catalog manifest loader and exact-symbolic validation helpers.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/posamentier/_static/medallion.svg",
+      "image_alt": "src.geometor.posamentier.catalog"
+    },
+    "modules/api/src/geometor/posamentier/constructions/index": {
+      "id": "modules/api/src/geometor/posamentier/constructions/index",
+      "docname": "modules/api/src/geometor/posamentier/constructions/index",
+      "type": "article",
+      "title": "src.geometor.posamentier.constructions",
+      "url": "https://geometor.github.io/posamentier/modules/api/src/geometor/posamentier/constructions/",
+      "description": "Exact symbolic geometor.model constructions for geometor.posamentier.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/posamentier/_static/medallion.svg",
+      "image_alt": "src.geometor.posamentier.constructions"
+    },
+    "modules/api/src/geometor/posamentier/formulas/index": {
+      "id": "modules/api/src/geometor/posamentier/formulas/index",
+      "docname": "modules/api/src/geometor/posamentier/formulas/index",
+      "type": "article",
+      "title": "src.geometor.posamentier.formulas",
+      "url": "https://geometor.github.io/posamentier/modules/api/src/geometor/posamentier/formulas/",
+      "description": "Exact SymPy symbolic formula verifiers for the Posamentier Appendix of Formulas.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/posamentier/_static/medallion.svg",
+      "image_alt": "src.geometor.posamentier.formulas"
+    },
+    "modules/api/src/geometor/posamentier/index": {
+      "id": "modules/api/src/geometor/posamentier/index",
+      "docname": "modules/api/src/geometor/posamentier/index",
+      "type": "article",
+      "title": "src.geometor.posamentier",
+      "url": "https://geometor.github.io/posamentier/modules/api/src/geometor/posamentier/",
+      "description": "Public package interface for geometor.posamentier.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/posamentier/_static/medallion.svg",
+      "image_alt": "src.geometor.posamentier"
+    },
+    "modules/api/src/geometor/posamentier/svg/index": {
+      "id": "modules/api/src/geometor/posamentier/svg/index",
+      "docname": "modules/api/src/geometor/posamentier/svg/index",
+      "type": "article",
+      "title": "src.geometor.posamentier.svg",
+      "url": "https://geometor.github.io/posamentier/modules/api/src/geometor/posamentier/svg/",
+      "description": "Theme-adaptive .euclid-graphic SVG renderer for geometor.posamentier.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/posamentier/_static/medallion.svg",
+      "image_alt": "src.geometor.posamentier.svg"
+    },
+    "modules/index": {
+      "id": "modules/index",
+      "docname": "modules/index",
+      "type": "article",
+      "title": "Modules",
+      "url": "https://geometor.github.io/posamentier/modules/",
+      "description": "API summary for geometor.posamentier:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/posamentier/_static/medallion.svg",
+      "image_alt": "Modules"
+    },
+    "people/index": {
+      "id": "people/index",
+      "docname": "people/index",
+      "type": "article",
+      "title": "People",
+      "url": "https://geometor.github.io/posamentier/people/",
+      "description_source": "empty",
+      "emblem": "https://geometor.github.io/posamentier/_static/medallion.svg",
+      "image_alt": "People",
+      "labels": [
+        "persons"
+      ]
+    },
+    "people/posamentier": {
+      "id": "people/posamentier",
+      "docname": "people/posamentier",
+      "type": "person",
+      "title": "Alfred S. Posamentier & Ingmar Lehmann",
+      "url": "https://geometor.github.io/posamentier/people/posamentier.html",
+      "description": "Primary author associated with The Glorious Golden Ratio.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/posamentier/_static/medallion.svg",
+      "image_alt": "Alfred S. Posamentier & Ingmar Lehmann",
+      "labels": [
+        "person-posamentier"
+      ]
+    },
+    "sources/index": {
+      "id": "sources/index",
+      "docname": "sources/index",
+      "type": "article",
+      "title": "Sources",
+      "url": "https://geometor.github.io/posamentier/sources/",
+      "description_source": "empty",
+      "emblem": "https://geometor.github.io/posamentier/_static/medallion.svg",
+      "image_alt": "Sources",
+      "labels": [
+        "sources"
+      ]
+    },
+    "sources/posamentier-2012-prometheus": {
+      "id": "sources/posamentier-2012-prometheus",
+      "docname": "sources/posamentier-2012-prometheus",
+      "type": "source_record",
+      "title": "The Glorious Golden Ratio (2012)",
+      "url": "https://geometor.github.io/posamentier/sources/posamentier-2012-prometheus.html",
+      "description": "Independent SymPy catalog cross-referencing Posamentier & Lehmann’s golden ratio problems.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/posamentier/_static/medallion.svg",
+      "image_alt": "The Glorious Golden Ratio (2012)",
+      "facets": {
+        "author": "Alfred S. Posamentier & Ingmar Lehmann",
+        "year": "2012",
+        "year_sort": 2012,
+        "year_display": "2012",
+        "era": "17 U.S.C. § 102(b) Catalog",
+        "site_url": "https://geometor.github.io/posamentier/",
+        "languages": [
+          "English"
+        ]
+      },
+      "labels": [
+        "source-posamentier-2012-prometheus"
+      ]
+    },
+    "todos/index": {
+      "id": "todos/index",
+      "docname": "todos/index",
+      "type": "article",
+      "title": "Todos",
+      "url": "https://geometor.github.io/posamentier/todos/",
+      "description_source": "empty",
+      "emblem": "https://geometor.github.io/posamentier/_static/medallion.svg",
+      "image_alt": "Todos"
+    },
+    "usage/index": {
+      "id": "usage/index",
+      "docname": "usage/index",
+      "type": "section",
+      "title": "Usage",
+      "url": "https://geometor.github.io/posamentier/usage/",
+      "description": "This archive is built with PHOTON Publish as an interconnected semantic book codex.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/posamentier/_static/medallion.svg",
+      "image_alt": "Usage",
+      "labels": [
+        "usage"
+      ]
+    }
+  },
+  "labels": {
+    "bibliography": "bibliography",
+    "cite-primary-work": "bibliography",
+    "posamentier-catalog": "catalog/index",
+    "connect": "connect",
+    "persons": "people/index",
+    "person-posamentier": "people/posamentier",
+    "sources": "sources/index",
+    "source-posamentier-2012-prometheus": "sources/posamentier-2012-prometheus",
+    "usage": "usage/index"
+  }
+}
