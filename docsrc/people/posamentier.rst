@@ -1,7 +1,7 @@
 :type: person
 :excerpt: Primary author associated with The Glorious Golden Ratio.
 
-.. _person-primary-author:
+.. _person-posamentier:
 
 Alfred S. Posamentier & Ingmar Lehmann
 ======================================
