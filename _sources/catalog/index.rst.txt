@@ -9,6 +9,9 @@
 :year: 2011
 :edition_year: 2026
 :excerpt: An exact symbolic mathematical catalog, Euclidean construction taxonomy, geometric facts, and Appendix of Formulas inspired by Posamentier & Lehmann's The Glorious Golden Ratio.
+:kicker: Prometheus Books · 2011 · 4 Collections · 16+ Exact Constructions
+:description: Atomic golden-ratio constructions (POS-1.01–POS-1.16), Kepler's 1:\sqrt{\phi}:\phi triangle, golden cuboids, triangle.
+:card_image: catalog/01-constructions/pos-1-01.svg
 
 .. _posamentier-catalog:
 
