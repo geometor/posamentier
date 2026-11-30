@@ -16,6 +16,7 @@ Chapter 1 of *The Glorious Golden Ratio* (:cite:`posamentier-2012`) surveys sixt
 .. toctree::
    :hidden:
 
+   summary
    pos-1-01
    pos-1-02
    pos-1-03

@@ -5,7 +5,7 @@
 Appendix D · Classical Geometric Theorems & Solids
 ==================================================
 
-**Cross-Links:** :ref:`etc:1stmorleytaylormarrcenter` · :ref:`Euclid III.22 <elements:iii.22>` · :ref:`Euclid VI.3 <elements:vi.3>`
+**Cross-Links:** :doc:`ETC Centers X(351)–X(400) <etc:centers/c-00351-00400/index>` · :ref:`Euclid III.22 <elements:iii.22>` · :ref:`Euclid VI.3 <elements:vi.3>`
 
 .. list-table:: Exact Classical Theorem & Polyhedral Formulas
    :header-rows: 1

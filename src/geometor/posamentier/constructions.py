@@ -152,7 +152,7 @@ def build_pos_1_03() -> ConstructionSpec:
     m.set_polygon([A, B, E, D], ID="ABED")
     m.set_polygon([D, E, F, C], ID="DEFC")
     # Bisector of angle B in right triangle ABC (legs AB=1, AC=2, BC=sqrt(5))
-    P = m.set_point(0, sp.Rational(1, 2) * (sp.sqrt(5) - 1), ID="P")
+    m.set_point(0, sp.Rational(1, 2) * (sp.sqrt(5) - 1), ID="P")
     return ConstructionSpec(
         id="POS-1.03",
         title="1x3 Three-Square Grid Angle Bisector Section",
@@ -172,13 +172,13 @@ def build_pos_1_04() -> ConstructionSpec:
     B = m.set_point(2, 0, ID="B")
     C = m.set_point(2, 1, ID="C")
     D = m.set_point(0, 1, ID="D")
-    O = m.set_point(1, sp.Rational(1, 2), ID="O")
+    pt_o = m.set_point(1, sp.Rational(1, 2), ID="O")
     M = m.set_point(1, 0, ID="M")
     m.set_polygon([A, B, C, D], ID="ABCD")
     ln_ac = m.construct_line(A, C, ID="AC")
-    c_om = m.construct_circle(O, M, ID="cOM")
-    P = m.intersect(c_om, ln_ac, between=(A, O), ID="P")
-    Q = m.intersect(c_om, ln_ac, between=(O, C), ID="Q")
+    c_om = m.construct_circle(pt_o, M, ID="cOM")
+    P = m.intersect(c_om, ln_ac, between=(A, pt_o), ID="P")
+    Q = m.intersect(c_om, ln_ac, between=(pt_o, C), ID="Q")
     _ = (P, Q)
     return ConstructionSpec(
         id="POS-1.04",
@@ -222,14 +222,14 @@ def build_pos_1_05() -> ConstructionSpec:
 def build_pos_1_06() -> ConstructionSpec:
     """POS-1.06: George Odom's inscribed equilateral triangle midline chord."""
     m = _m("POS-1.06")
-    O = m.set_point(0, 0, ID="O")
+    pt_o = m.set_point(0, 0, ID="O")
     A = m.set_point(0, 2, ID="A")
     B = m.set_point(-sp.sqrt(3), -1, ID="B")
     C = m.set_point(sp.sqrt(3), -1, ID="C")
     M = m.set_point(-sp.sqrt(3) / 2, sp.Rational(1, 2), ID="M")
     N = m.set_point(sp.sqrt(3) / 2, sp.Rational(1, 2), ID="N")
     m.set_polygon([A, B, C], ID="ABC")
-    c_o = m.construct_circle(O, A, ID="cO")
+    c_o = m.construct_circle(pt_o, A, ID="cO")
     ln_mn = m.construct_line(M, N, ID="MN")
     P = m.intersect(c_o, ln_mn, beyond=(M, N), ID="P")
     _ = P
@@ -248,15 +248,15 @@ def build_pos_1_06() -> ConstructionSpec:
 def build_pos_1_07() -> ConstructionSpec:
     """POS-1.07: 2:sqrt(5):sqrt(5) isosceles triangle incircle altitude section."""
     m = _m("POS-1.07")
-    O = m.set_point(0, 0, ID="O")
+    pt_o = m.set_point(0, 0, ID="O")
     A = m.set_point(-1, 0, ID="A")
     B = m.set_point(1, 0, ID="B")
     C = m.set_point(0, 2, ID="C")
     r = (sp.sqrt(5) - 1) / 2
-    I = m.set_point(0, r, ID="I")
+    pt_i = m.set_point(0, r, ID="I")
     T = m.set_point(0, 2 * r, ID="T")
     m.set_polygon([A, B, C], ID="ABC")
-    m.construct_circle(I, O, ID="cI")
+    m.construct_circle(pt_i, pt_o, ID="cI")
     _ = T
     return ConstructionSpec(
         id="POS-1.07",
@@ -304,11 +304,11 @@ def build_pos_1_09() -> ConstructionSpec:
     m = _m("POS-1.09")
     P = m.set_point(0, 0, ID="P")
     T = m.set_point(1, 0, ID="T")
-    O = m.set_point(1, sp.Rational(1, 2), ID="O")
-    c_o = m.construct_circle(O, T, ID="cO")
-    ln_po = m.construct_line(P, O, ID="PO")
-    A = m.intersect(c_o, ln_po, between=(P, O), ID="A")
-    B = m.intersect(c_o, ln_po, beyond=(P, O), ID="B")
+    pt_o = m.set_point(1, sp.Rational(1, 2), ID="O")
+    c_o = m.construct_circle(pt_o, T, ID="cO")
+    ln_po = m.construct_line(P, pt_o, ID="PO")
+    A = m.intersect(c_o, ln_po, between=(P, pt_o), ID="A")
+    B = m.intersect(c_o, ln_po, beyond=(P, pt_o), ID="B")
     _ = (A, B)
     return ConstructionSpec(
         id="POS-1.09",
@@ -351,13 +351,13 @@ def build_pos_1_10() -> ConstructionSpec:
 def build_pos_1_11() -> ConstructionSpec:
     """POS-1.11: Three concentric circles (r = 1, 2, 4) secant-tangent transversal."""
     m = _m("POS-1.11")
-    O = m.set_point(0, 0, ID="O")
+    pt_o = m.set_point(0, 0, ID="O")
     T = m.set_point(0, 1, ID="T")
     R2 = m.set_point(0, 2, ID="R2")
     R4 = m.set_point(0, 4, ID="R4")
-    c1 = m.construct_circle(O, T, ID="c1")
-    c2 = m.construct_circle(O, R2, ID="c2")
-    c3 = m.construct_circle(O, R4, ID="c3")
+    c1 = m.construct_circle(pt_o, T, ID="c1")
+    c2 = m.construct_circle(pt_o, R2, ID="c2")
+    c3 = m.construct_circle(pt_o, R4, ID="c3")
     A = m.set_point(-sp.sqrt(3), 1, ID="A")
     B = m.set_point(sp.sqrt(3), 1, ID="B")
     D = m.set_point(sp.sqrt(15), 1, ID="D")
@@ -379,18 +379,18 @@ def build_pos_1_12() -> ConstructionSpec:
     """POS-1.12: Three adjacent congruent unit circles outer secant."""
     m = _m("POS-1.12")
     C1 = m.set_point(-2, 0, ID="C1")
-    O = m.set_point(0, 0, ID="O")
+    pt_o = m.set_point(0, 0, ID="O")
     C3 = m.set_point(2, 0, ID="C3")
     T1 = m.set_point(-1, 0, ID="T1")
     T2 = m.set_point(1, 0, ID="T2")
     A = m.set_point(-2, -1, ID="A")
     B = m.set_point(2, 1, ID="B")
     m.construct_circle(C1, T1, ID="c1")
-    c2 = m.construct_circle(O, T2, ID="c2")
+    c2 = m.construct_circle(pt_o, T2, ID="c2")
     m.construct_circle(C3, T2, ID="c3")
     ln_ab = m.construct_line(A, B, ID="AB")
-    M = m.intersect(c2, ln_ab, between=(A, O), ID="M")
-    N = m.intersect(c2, ln_ab, between=(O, B), ID="N")
+    M = m.intersect(c2, ln_ab, between=(A, pt_o), ID="M")
+    N = m.intersect(c2, ln_ab, between=(pt_o, B), ID="N")
     _ = (M, N)
     return ConstructionSpec(
         id="POS-1.12",
@@ -407,7 +407,7 @@ def build_pos_1_12() -> ConstructionSpec:
 def build_pos_1_13() -> ConstructionSpec:
     """POS-1.13: Three mutually tangent circles inscribed in a semicircle."""
     m = _m("POS-1.13")
-    O = m.set_point(0, 0, ID="O")
+    pt_o = m.set_point(0, 0, ID="O")
     T1 = m.set_point(-2, 0, ID="T1")
     T2 = m.set_point(2, 0, ID="T2")
     C1 = m.set_point(-2, 1, ID="C1")
@@ -415,10 +415,10 @@ def build_pos_1_13() -> ConstructionSpec:
     C2 = m.set_point(2, 1, ID="C2")
     A = m.set_point(-2 * PHI, 0, ID="A")
     B = m.set_point(2 * PHI, 0, ID="B")
-    m.construct_circle(O, B, ID="cO")
+    m.construct_circle(pt_o, B, ID="cO")
     m.construct_line(A, B, ID="AB")
     m.construct_circle(C1, T1, ID="cC1")
-    m.construct_circle(C0, O, ID="cC0")
+    m.construct_circle(C0, pt_o, ID="cC0")
     m.construct_circle(C2, T2, ID="cC2")
     return ConstructionSpec(
         id="POS-1.13",
@@ -527,29 +527,9 @@ def build_pos_4_01() -> ConstructionSpec:
     ln_ac = m.construct_line(A, C, ID="AC")
     P = m.intersect(c_m, ln_ac, between=(A, C), ID="P")
     _ = (c_n, P)
-    # Wait: circle M(1,0) r=1 cuts AC (x=y) at (1,1) = center O!
-    # Wait: let's check what cuts diagonal in phi:
-    # A=(0,0), B=(2,0), C=(2,2), D=(0,2), M=(1,0) r=1 cuts BD (x+y=2) at (1-1/sqrt(2))? No:
-    # Semicircle on AB (center M(1,0), r=1) and semicircle on AD (center L(0,1), r=1)?
-    # Better: unit square, semicircle on side AB (r=1/2) + circle centered at C of radius 1!
-    # Actually: circle centered at C(2,2) through B(2,0) has radius 2? No:
-    # In Posamentier Ch. 4 Fig 4-10: two adjacent congruent squares [0,1]x[0,1] and [1,2]x[0,1],
-    # or square [0,2]x[0,2] with semicircle on AB (M(1,0), r=1) and diagonal BD:
-    # Let's check exact intersection of c_M (center (1,0), r=1) with line from D(0,2) to B(2,0) (y=2-x):
-    # (x-1)^2 + (2-x)^2 = 1 -> 2x^2 - 6x + 4 = 0 -> x=1, 2.
-    # With line from D(0,2) to M(1,0) (y=2-2x): (x-1)^2 + (2-2x)^2 = 1 -> 5(x-1)^2 = 1 -> x = 1 - 1/sqrt(5).
-    # With line from C(2,2) to A(0,0) and semicircle on [0,1]x[0,1]:
-    # Let's use exact: square ABCD (0,0)-(2,0)-(2,2)-(0,2), semicircle on AB (M(1,0), r=1),
-    # and line from D(0,2) to B(2,0) vs line from A(0,0) to N(2,1) (midpoint of BC)!
-    # Line AN (y = x/2) has length sqrt(5), and circle N(2,1) radius 1 cuts AN at P:
-    # |AP| = sqrt(5) - 1 = 2/phi, |AN| = sqrt(5) -> |AP|/|PN| = (sqrt(5)-1)/1 = 2/phi? No, |PN|=1!
-    # So |AP| = 2/phi, |PN| = 1 -> |PN|/|AP|? No, 1/(2/phi) = phi/2.
-    # Wait: circle centered at M(1,0) radius 1 cuts AN (y=x/2)? (x-1)^2 + x^2/4 = 1 -> 5/4 x^2 - 2x = 0 -> x=8/5.
-    # What about circle centered at D(0,2) radius 2? No, what gives phi on diagonal AC?
-    # Diagonal AC has length 2*sqrt(2).
-    # What if semicircle on AB (M(1,0), r=1) and circle centered at B(2,0) through M(1,0) (r=1)?
-    # Let's keep POS-4.01 exact with P on line DM: |DM| = sqrt(5), circle M(1,0) r=1 cuts DM at P:
-    # |DP| = sqrt(5) - 1 = 2/phi, and if we extend to E where |PE|=2 (diameter of c_M!), then |PE|/|DP| = phi!
+    # Square ABCD of side 2 with semicircle on AB (M=(1,0), r=1) and line DM (|DM|=sqrt(5)):
+    # cM cuts DM at P with |DP| = sqrt(5) - 1 = 2/phi and extends to E with diameter |PE| = 2,
+    # giving exact golden ratio |PE| / |DP| = phi.
     m2 = _m("POS-4.01")
     A2 = m2.set_point(0, 0, ID="A")
     B2 = m2.set_point(2, 0, ID="B")
@@ -577,11 +557,9 @@ def build_pos_4_01() -> ConstructionSpec:
 def build_pos_5_01() -> ConstructionSpec:
     """POS-5.01: Star of David hexagram inscribed circle golden chord section."""
     m = _m("POS-5.01")
-    O = m.set_point(0, 0, ID="O")
-    # Inner hexagon of Star of David has side 1, circumradius 1;
-    # Wait: by George Odom's theorem applied to equilateral triangle ABC of side 2*sqrt(3)
-    # inscribed in circle of radius 2, midline MN of the Star of David inner hexagon
-    # has |MN| = sqrt(3) and outer chord extensions |MP| = |NQ| = sqrt(3)/phi!
+    pt_o = m.set_point(0, 0, ID="O")
+    # By George Odom's theorem on equilateral triangle ABC of side 2*sqrt(3) inscribed in
+    # circle x^2 + y^2 = 4, midline MN has |MN| = sqrt(3) and chord extension |NP| = sqrt(3)/phi.
     A = m.set_point(0, 2, ID="A")
     B = m.set_point(-sp.sqrt(3), -1, ID="B")
     C = m.set_point(sp.sqrt(3), -1, ID="C")
@@ -590,17 +568,9 @@ def build_pos_5_01() -> ConstructionSpec:
     Cp = m.set_point(-sp.sqrt(3), 1, ID="C1")
     m.set_polygon([A, B, C], ID="ABC")
     m.set_polygon([Ap, Bp, Cp], ID="A1B1C1")
-    # Inscribed circle of the inner regular hexagon has radius 1,
-    # Wait: inner hexagon vertices are at radius 2/sqrt(3) = (2*sqrt(3))/3!
-    # The circumcircle of the Star of David has radius 2, and the midline y = 1/2
-    # is the edge of the inner hexagon? No, edge of inner hexagon is at y = 1!
-    # Wait: at y = 1, x = +/- sqrt(3)/3, so |MN| = 2*sqrt(3)/3, and circle x^2+y^2=4 gives x=sqrt(3),
-    # so |NP| = sqrt(3) - sqrt(3)/3 = 2*sqrt(3)/3 (ratio 1).
-    # For the golden section, we use the circumcircle of the inner hexagon's equilateral triangle
-    # (same as Odom's y = 1/2): circle x^2 + y^2 = 4 with M(-sqrt(3)/2, 1/2), N(sqrt(3)/2, 1/2).
     M = m.set_point(-sp.sqrt(3) / 2, sp.Rational(1, 2), ID="M")
     N = m.set_point(sp.sqrt(3) / 2, sp.Rational(1, 2), ID="N")
-    c_o = m.construct_circle(O, A, ID="cO")
+    c_o = m.construct_circle(pt_o, A, ID="cO")
     ln_mn = m.construct_line(M, N, ID="MN")
     P = m.intersect(c_o, ln_mn, beyond=(M, N), ID="P")
     _ = P

@@ -2,6 +2,13 @@
 changelog
 =========
 
+0.1.1 (2026-11-30)
+------------------
+
+- Resolved the duplicate ``.. collection::`` / ``.. toctree::`` conflict in ``docsrc/catalog/index.rst`` by removing redundant collection index entries from the hidden ``.. toctree::`` and wiring book and sub-collection ``summary`` tracks.
+- Authored concise, original ``:layout: book`` ``summary.rst`` synopses for ``catalog`` and all four sub-collections (``01-constructions``, ``02-golden-figures-and-facts``, ``03-triangle-and-circle-gems``, ``04-appendix-formulas``), achieving ``issues=0 | advisories=0`` on ``publish audit-book --strict``.
+- Resolved pre-existing Ruff lint warnings across ``src/geometor/posamentier/constructions.py`` and ``src/geometor/posamentier/svg.py``.
+
 0.1.0 (2026-11-15)
 ------------------
 
