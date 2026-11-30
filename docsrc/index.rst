@@ -15,25 +15,9 @@ Alfred S. Posamentier & Ingmar Lehmann
 Inside This Reference
 ---------------------
 
-.. container:: home-book-hero
-
-   .. container:: home-book-thumb plate-light
-
-      .. image:: catalog/01-constructions/pos-1-01.svg
-         :alt: Classical Square Side-Midpoint Arc Extension constructing the Golden Ratio
-         :target: catalog/index.html
-
-   .. container:: home-book-body
-
-      .. rubric:: Prometheus Books · 2011 · 4 Collections · 16+ Exact Constructions
-
-      **The Glorious Golden Ratio — Mathematical Catalog & Concordance** — Atomic golden-ratio constructions (``POS-1.01``–``POS-1.16``), Kepler's :math:`1:\sqrt{\phi}:\phi` triangle, golden cuboids, triangle and circle gems, and an Appendix of Formulas verified in exact SymPy arithmetic.
-
-      .. container:: home-actions
-
-         * :doc:`Open Mathematical Catalog → <catalog/index>`
-         * :doc:`16 Constructions → <catalog/01-constructions/index>`
-         * :doc:`Triangle & Circle Gems → <catalog/03-triangle-and-circle-gems/index>`
+.. card:: catalog/index
+   :layout: hero
+   :highlights: 16 Constructions <catalog/01-constructions/index>, Triangle & Circle Gems <catalog/03-triangle-and-circle-gems/index>
 
 Key Features
 ------------
