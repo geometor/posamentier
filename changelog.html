@@ -11,11 +11,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <link rel="canonical" href="https://geometor.github.io/posamentier/changelog.html" />
-  <meta name="description" content="Initialize geometor.posamentier (catalog archetype): Exact symbolic mathematical catalog and concordance inspired by The Glorious Golden Ratio (Alfred S. Posamentier &amp; Ingmar Lehmann)." />
+  <meta name="description" content="Resolved the duplicate .. collection:: / .. toctree:: conflict in docsrc/catalog/index.rst by removing redundant collection index entries from the hidden .. toctree:: and wiring book and…" />
   <meta property="og:site_name" content="GEOMETOR" />
   <meta property="og:type" content="article" />
   <meta property="og:title" content="changelog — Alfred S. Posamentier &amp; Ingmar Lehmann • GEOMETOR" />
-  <meta property="og:description" content="Initialize geometor.posamentier (catalog archetype): Exact symbolic mathematical catalog and concordance inspired by The Glorious Golden Ratio (Alfred S. Posamentier &amp; Ingmar Lehmann)." />
+  <meta property="og:description" content="Resolved the duplicate .. collection:: / .. toctree:: conflict in docsrc/catalog/index.rst by removing redundant collection index entries from the hidden .. toctree:: and wiring book and…" />
   <meta property="og:url" content="https://geometor.github.io/posamentier/changelog.html" />
   <meta property="og:image" content="https://geometor.github.io/posamentier/_static/social/banner.png" />
   <meta property="og:image:type" content="image/png" />
@@ -24,14 +24,14 @@
   <meta property="og:image:alt" content="Alfred S. Posamentier &amp; Ingmar Lehmann — GEOMETOR" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="changelog — Alfred S. Posamentier &amp; Ingmar Lehmann • GEOMETOR" />
-  <meta name="twitter:description" content="Initialize geometor.posamentier (catalog archetype): Exact symbolic mathematical catalog and concordance inspired by The Glorious Golden Ratio (Alfred S. Posamentier &amp; Ingmar Lehmann)." />
+  <meta name="twitter:description" content="Resolved the duplicate .. collection:: / .. toctree:: conflict in docsrc/catalog/index.rst by removing redundant collection index entries from the hidden .. toctree:: and wiring book and…" />
   <meta name="twitter:image" content="https://geometor.github.io/posamentier/_static/social/banner.png" />
   <meta name="twitter:image:alt" content="Alfred S. Posamentier &amp; Ingmar Lehmann — GEOMETOR" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=ea5fcf70" />
-  <link rel="stylesheet" type="text/css" href="_static/css/styles.css?v=ed04ea08" />
+  <link rel="stylesheet" type="text/css" href="_static/css/styles.css?v=f413b139" />
   <link rel="stylesheet" type="text/css" href="_static/graphviz.css?v=4ae1632d" />
   <link rel="stylesheet" type="text/css" href="_static/css/geometor-svg.css?v=3b7c6bb1" />
   <link rel="stylesheet" href="_static/css/print.css" type="text/css" media="print" />
@@ -102,7 +102,15 @@
         <section class="level-1" id="changelog">
         <h1>changelog<a class="headerlink" href="#changelog" title="Link to this heading">¶</a></h1>
         <section class="level-2" id="id1">
-        <h2>0.1.0 (2026-11-15)<a class="headerlink" href="#id1" title="Link to this heading">¶</a></h2>
+        <h2>0.1.1 (2026-11-30)<a class="headerlink" href="#id1" title="Link to this heading">¶</a></h2>
+        <ul class="simple">
+        <li><p>Resolved the duplicate <code class="docutils literal notranslate"><span class="pre">..</span> <span class="pre">collection::</span></code> / <code class="docutils literal notranslate"><span class="pre">..</span> <span class="pre">toctree::</span></code> conflict in <code class="docutils literal notranslate"><span class="pre">docsrc/catalog/index.rst</span></code> by removing redundant collection index entries from the hidden <code class="docutils literal notranslate"><span class="pre">..</span> <span class="pre">toctree::</span></code> and wiring book and sub-collection <code class="docutils literal notranslate"><span class="pre">summary</span></code> tracks.</p></li>
+        <li><p>Authored concise, original <code class="docutils literal notranslate"><span class="pre">:layout:</span> <span class="pre">book</span></code> <code class="docutils literal notranslate"><span class="pre">summary.rst</span></code> synopses for <code class="docutils literal notranslate"><span class="pre">catalog</span></code> and all four sub-collections (<code class="docutils literal notranslate"><span class="pre">01-constructions</span></code>, <code class="docutils literal notranslate"><span class="pre">02-golden-figures-and-facts</span></code>, <code class="docutils literal notranslate"><span class="pre">03-triangle-and-circle-gems</span></code>, <code class="docutils literal notranslate"><span class="pre">04-appendix-formulas</span></code>), achieving <code class="docutils literal notranslate"><span class="pre">issues=0</span> <span class="pre">|</span> <span class="pre">advisories=0</span></code> on <code class="docutils literal notranslate"><span class="pre">publish</span> <span class="pre">audit-book</span> <span class="pre">--strict</span></code>.</p></li>
+        <li><p>Resolved pre-existing Ruff lint warnings across <code class="docutils literal notranslate"><span class="pre">src/geometor/posamentier/constructions.py</span></code> and <code class="docutils literal notranslate"><span class="pre">src/geometor/posamentier/svg.py</span></code>.</p></li>
+        </ul>
+        </section>
+        <section class="level-2" id="id2">
+        <h2>0.1.0 (2026-11-15)<a class="headerlink" href="#id2" title="Link to this heading">¶</a></h2>
         <ul class="simple">
         <li><p>Initialize <code class="docutils literal notranslate"><span class="pre">geometor.posamentier</span></code> (catalog archetype): Exact symbolic mathematical catalog and concordance inspired by The Glorious Golden Ratio (Alfred S. Posamentier &amp; Ingmar Lehmann).</p></li>
         </ul>
@@ -148,19 +156,28 @@
     <aside class="aside-recent-logs">
       <h3>Recent Logs</h3>
       <ul>
+        <li><a href="log/26.334-095000/index.html">Wave 2 Catalog Purity, Collection Summaries & Lint Cleanup (v0.1.1)</a></li>
         <li><a href="log/26.319-000000/index.html">Initialize posamentier (catalog)</a></li>
       </ul>
     </aside>
     <aside class="aside-tags">
       <h3>Tags</h3>
       <ul>
+        <li><a href="tags/book-audit.html">book-audit</a></li>
         <li><a href="tags/catalog.html">catalog</a></li>
         <li><a href="tags/init.html">init</a></li>
+        <li><a href="tags/posamentier.html">posamentier</a></li>
+        <li><a href="tags/ruff.html">ruff</a></li>
+        <li><a href="tags/summary.html">summary</a></li>
+        <li><a href="tags/wave2.html">wave2</a></li>
       </ul>
     </aside>
     <aside class="aside-categories">
       <h3>Categories</h3>
       <ul>
+        <li><a href="categories/audit.html">audit</a></li>
+        <li><a href="categories/catalog.html">catalog</a></li>
+        <li><a href="categories/codex.html">codex</a></li>
         <li><a href="categories/initialization.html">initialization</a></li>
       </ul>
     </aside>
@@ -175,6 +192,7 @@
         <li><a href="types/log.html">log</a></li>
         <li><a href="types/person.html">person</a></li>
         <li><a href="types/source_record.html">source_record</a></li>
+        <li><a href="types/summary.html">summary</a></li>
         <li><a href="types/theorem.html">theorem</a></li>
       </ul>
     </aside>
@@ -200,7 +218,7 @@
 
   <script src="_static/jquery.js?v=5d32c60e"></script>
   <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-  <script src="_static/documentation_options.js?v=01f34227"></script>
+  <script src="_static/documentation_options.js?v=a58bc63e"></script>
   <script src="_static/doctools.js?v=fd6eb6e6"></script>
   <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
   <script src="_static/js/collection_controls.js?v=aec22690"></script>

@@ -143,7 +143,4 @@ Chapter 1 — 16 Constructions Equivalence Matrix
 .. toctree::
    :hidden:
 
-   01-constructions/index
-   02-golden-figures-and-facts/index
-   03-triangle-and-circle-gems/index
-   04-appendix-formulas/index
+   summary

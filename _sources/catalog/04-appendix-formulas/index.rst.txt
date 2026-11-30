@@ -21,6 +21,7 @@ This dedicated **Appendix of Formulas** consolidates the exact symbolic identiti
 .. toctree::
    :hidden:
 
+   summary
    golden-ratio-formulas
    fibonacci-lucas-formulas
    triangle-circle-formulas

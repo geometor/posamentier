@@ -16,6 +16,7 @@ Alongside *The Glorious Golden Ratio*, Alfred S. Posamentier's geometry monograp
 .. toctree::
    :hidden:
 
+   summary
    triangle-centers-and-lines
    ceva-menelaus-stewart
    ptolemy-brahmagupta-morley
