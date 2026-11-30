@@ -5,7 +5,7 @@
 Appendix C · Triangle Centers, Areas & Circles
 ==============================================
 
-**Cross-Links:** :doc:`Incenter X(1) <etc:centers/c-00001-00019/x-00001/index>` · :doc:`Centroid X(2) <etc:centers/c-00001-00019/x-00002/index>` · :doc:`Circumcenter X(3) <etc:centers/c-00001-00019/x-00003/index>` · :doc:`Orthocenter X(4) <etc:centers/c-00001-00019/x-00004/index>` · :doc:`Nine-Point Center X(5) <etc:centers/c-00001-00019/x-00005/index>`
+**Cross-Links:** :doc:`Incenter X(1) <etc:centers/c-00001-00019/index>` · :doc:`Centroid X(2) <etc:centers/c-00001-00019/index>` · :doc:`Circumcenter X(3) <etc:centers/c-00001-00019/index>` · :doc:`Orthocenter X(4) <etc:centers/c-00001-00019/index>` · :doc:`Nine-Point Center X(5) <etc:centers/c-00001-00019/index>`
 
 Let :math:`\triangle ABC` have side lengths :math:`a, b, c`, semiperimeter :math:`s = \frac{a+b+c}{2}`, and area :math:`K`.
 

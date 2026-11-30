@@ -16,6 +16,7 @@ Chapters 2 through 7 of *The Glorious Golden Ratio* (:cite:`posamentier-2012`) e
 .. toctree::
    :hidden:
 
+   summary
    kepler-triangle
    fibonacci-lucas-properties
    golden-figures

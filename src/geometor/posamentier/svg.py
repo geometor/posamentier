@@ -29,23 +29,63 @@ EMBEDDED_SVG_STYLE: str = """
     font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
   }
   .euclid-graphic .svg-bg { fill: none; }
-  .euclid-graphic .geom-circle.conic-curve { fill: none; stroke: #0284c7; stroke-width: 1.85; stroke-opacity: 0.82; }
-  .euclid-graphic .geom-circle.aux-circle { fill: none; stroke: #0369a1; stroke-width: 1.35; stroke-dasharray: 5 3.5; stroke-opacity: 0.62; }
-  .euclid-graphic .geom-circle.golden-circle { fill: none; stroke: #d4af37; stroke-width: 2.35; stroke-opacity: 0.92; }
-  .euclid-graphic .geom-polygon.poly-shape { fill: #0284c7; fill-opacity: 0.07; stroke: #334155; stroke-width: 1.85; stroke-linejoin: round; }
-  .euclid-graphic .geom-polygon.golden-poly { fill: #d4af37; fill-opacity: 0.11; stroke: #d4af37; stroke-width: 2.1; stroke-linejoin: round; }
-  .euclid-graphic .geom-line { fill: none; stroke: #475569; stroke-width: 1.45; stroke-linecap: round; stroke-opacity: 0.72; }
-  .euclid-graphic .geom-line.aux-line { fill: none; stroke: #64748b; stroke-width: 1.2; stroke-dasharray: 5 3.5; stroke-opacity: 0.58; }
-  .euclid-graphic .geom-segment.struct-segment { fill: none; stroke: #334155; stroke-width: 1.95; stroke-linecap: round; stroke-opacity: 0.88; }
-  .euclid-graphic .geom-segment.aux-segment { fill: none; stroke: #64748b; stroke-width: 1.35; stroke-dasharray: 4.5 3; stroke-linecap: round; stroke-opacity: 0.68; }
-  .euclid-graphic .geom-segment.golden-major-glow { fill: none; stroke: #d4af37; stroke-opacity: 0.28; stroke-width: 9.5; stroke-linecap: round; pointer-events: none; }
-  .euclid-graphic .geom-segment.golden-major { fill: none; stroke: #d4af37; color: #78350f; stroke-width: 4.3; stroke-linecap: round; }
-  .euclid-graphic .geom-segment.golden-minor { fill: none; stroke: #c2410c; color: #7c2d12; stroke-width: 3.7; stroke-linecap: round; }
-  .euclid-graphic .geom-overlay { fill: none; stroke: none; stroke-width: 10; stroke-linecap: round; opacity: 0; pointer-events: none; }
+  .euclid-graphic .geom-circle.conic-curve {
+    fill: none; stroke: #0284c7; stroke-width: 1.85; stroke-opacity: 0.82;
+  }
+  .euclid-graphic .geom-circle.aux-circle {
+    fill: none; stroke: #0369a1; stroke-width: 1.35;
+    stroke-dasharray: 5 3.5; stroke-opacity: 0.62;
+  }
+  .euclid-graphic .geom-circle.golden-circle {
+    fill: none; stroke: #d4af37; stroke-width: 2.35; stroke-opacity: 0.92;
+  }
+  .euclid-graphic .geom-polygon.poly-shape {
+    fill: #0284c7; fill-opacity: 0.07; stroke: #334155;
+    stroke-width: 1.85; stroke-linejoin: round;
+  }
+  .euclid-graphic .geom-polygon.golden-poly {
+    fill: #d4af37; fill-opacity: 0.11; stroke: #d4af37;
+    stroke-width: 2.1; stroke-linejoin: round;
+  }
+  .euclid-graphic .geom-line {
+    fill: none; stroke: #475569; stroke-width: 1.45;
+    stroke-linecap: round; stroke-opacity: 0.72;
+  }
+  .euclid-graphic .geom-line.aux-line {
+    fill: none; stroke: #64748b; stroke-width: 1.2;
+    stroke-dasharray: 5 3.5; stroke-opacity: 0.58;
+  }
+  .euclid-graphic .geom-segment.struct-segment {
+    fill: none; stroke: #334155; stroke-width: 1.95;
+    stroke-linecap: round; stroke-opacity: 0.88;
+  }
+  .euclid-graphic .geom-segment.aux-segment {
+    fill: none; stroke: #64748b; stroke-width: 1.35;
+    stroke-dasharray: 4.5 3; stroke-linecap: round; stroke-opacity: 0.68;
+  }
+  .euclid-graphic .geom-segment.golden-major-glow {
+    fill: none; stroke: #d4af37; stroke-opacity: 0.28;
+    stroke-width: 9.5; stroke-linecap: round; pointer-events: none;
+  }
+  .euclid-graphic .geom-segment.golden-major {
+    fill: none; stroke: #d4af37; color: #78350f;
+    stroke-width: 4.3; stroke-linecap: round;
+  }
+  .euclid-graphic .geom-segment.golden-minor {
+    fill: none; stroke: #c2410c; color: #7c2d12;
+    stroke-width: 3.7; stroke-linecap: round;
+  }
+  .euclid-graphic .geom-overlay {
+    fill: none; stroke: none; stroke-width: 10;
+    stroke-linecap: round; opacity: 0; pointer-events: none;
+  }
   .euclid-graphic .geom-point { fill: #0369a1; stroke: #fafaf9; stroke-width: 1.5; }
   .euclid-graphic .geom-point.given-point { fill: #0f172a; }
   .euclid-graphic .geom-point.golden-point { fill: #d4af37; stroke: #1c1917; stroke-width: 1.7; }
-  .euclid-graphic .geom-point-halo { fill: none; stroke: #d4af37; stroke-opacity: 0.55; stroke-width: 1.8; pointer-events: none; }
+  .euclid-graphic .geom-point-halo {
+    fill: none; stroke: #d4af37; stroke-opacity: 0.55;
+    stroke-width: 1.8; pointer-events: none;
+  }
   .euclid-graphic .geom-label {
     fill: #1c1917;
     font-size: 13.5px;
@@ -79,17 +119,26 @@ EMBEDDED_SVG_STYLE: str = """
 """.strip()
 
 _TICK_DEFS: str = """  <defs>
-    <marker id="geom-tick-1" markerUnits="userSpaceOnUse" viewBox="-5 -8 10 16" markerWidth="10" markerHeight="16" orient="auto">
-      <line x1="0" y1="-6.2" x2="0" y2="6.2" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" />
+    <marker id="geom-tick-1" markerUnits="userSpaceOnUse"
+            viewBox="-5 -8 10 16" markerWidth="10" markerHeight="16" orient="auto">
+      <line x1="0" y1="-6.2" x2="0" y2="6.2"
+            stroke="currentColor" stroke-width="1.85" stroke-linecap="round" />
     </marker>
-    <marker id="geom-tick-2" markerUnits="userSpaceOnUse" viewBox="-7 -8 14 16" markerWidth="14" markerHeight="16" orient="auto">
-      <line x1="-2.4" y1="-6.2" x2="-2.4" y2="6.2" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" />
-      <line x1="2.4" y1="-6.2" x2="2.4" y2="6.2" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" />
+    <marker id="geom-tick-2" markerUnits="userSpaceOnUse"
+            viewBox="-7 -8 14 16" markerWidth="14" markerHeight="16" orient="auto">
+      <line x1="-2.4" y1="-6.2" x2="-2.4" y2="6.2"
+            stroke="currentColor" stroke-width="1.75" stroke-linecap="round" />
+      <line x1="2.4" y1="-6.2" x2="2.4" y2="6.2"
+            stroke="currentColor" stroke-width="1.75" stroke-linecap="round" />
     </marker>
-    <marker id="geom-tick-3" markerUnits="userSpaceOnUse" viewBox="-9 -8 18 16" markerWidth="18" markerHeight="16" orient="auto">
-      <line x1="-4.4" y1="-6.2" x2="-4.4" y2="6.2" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" />
-      <line x1="0" y1="-6.2" x2="0" y2="6.2" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" />
-      <line x1="4.4" y1="-6.2" x2="4.4" y2="6.2" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" />
+    <marker id="geom-tick-3" markerUnits="userSpaceOnUse"
+            viewBox="-9 -8 18 16" markerWidth="18" markerHeight="16" orient="auto">
+      <line x1="-4.4" y1="-6.2" x2="-4.4" y2="6.2"
+            stroke="currentColor" stroke-width="1.65" stroke-linecap="round" />
+      <line x1="0" y1="-6.2" x2="0" y2="6.2"
+            stroke="currentColor" stroke-width="1.65" stroke-linecap="round" />
+      <line x1="4.4" y1="-6.2" x2="4.4" y2="6.2"
+            stroke="currentColor" stroke-width="1.65" stroke-linecap="round" />
     </marker>
   </defs>"""
 
@@ -326,7 +375,8 @@ def render_model_svg(
             aliases = f"/ {hl.p2} {hl.p1} / | {hl.p1}{hl.p2} | {hl.p2}{hl.p1}"
             if hl.role == "golden-major":
                 graphics_lines.append(
-                    f'      <path class="geom-segment golden-major-glow" d="{d_attr}" fill="none" />'
+                    '      <path class="geom-segment golden-major-glow" '
+                    f'd="{d_attr}" fill="none" />'
                 )
             graphics_lines.append(
                 f'      <path class="geom-segment {hl.role}" d="{d_attr}" '
@@ -376,7 +426,8 @@ def render_model_svg(
         "  <style>",
         EMBEDDED_SVG_STYLE,
         "  </style>",
-        f'  <rect class="svg-bg" x="0" y="0" width="{width}" height="{height}" rx="6" fill="none" />',
+        f'  <rect class="svg-bg" x="0" y="0" width="{width}" height="{height}" '
+        'rx="6" fill="none" />',
         '  <g id="elements">',
         '    <g id="graphics">',
         *graphics_lines,

@@ -5,7 +5,7 @@
 Ptolemy, Brahmagupta & Morley's Trisector Theorem
 =================================================
 
-**Cross-Links:** :ref:`etc:1stmorleytaylormarrcenter` · :ref:`Euclid III.22 <elements:iii.22>` · :func:`~geometor.posamentier.formulas.verify_ptolemy_cyclic_quad`
+**Cross-Links:** :doc:`ETC Centers X(351)–X(400) <etc:centers/c-00351-00400/index>` · :ref:`Euclid III.22 <elements:iii.22>` · :func:`~geometor.posamentier.formulas.verify_ptolemy_cyclic_quad`
 
 1. **Ptolemy's First & Second Theorems (Cyclic Quadrilaterals)**:
    For a convex quadrilateral :math:`ABCD` with consecutive sides :math:`a, b, c, d` and diagonals :math:`e = AC`, :math:`f = BD`, Ptolemy's inequality :math:`ac + bd \ge ef` holds with equality if and only if :math:`ABCD` is cyclic:
@@ -30,4 +30,4 @@ Ptolemy, Brahmagupta & Morley's Trisector Theorem
 
       s_{\text{Morley}} = 8R \sin\frac{A}{3} \sin\frac{B}{3} \sin\frac{C}{3}.
 
-   The first Morley–Taylor–Marr center is cataloged in ``geometor/etc`` as :ref:`etc:1stmorleytaylormarrcenter`.
+   The first Morley–Taylor–Marr center ``X(356)`` is cataloged in ``geometor/etc`` under :doc:`X(351)–X(400) <etc:centers/c-00351-00400/index>`.

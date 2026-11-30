@@ -34,7 +34,7 @@ from geometor.posamentier.formulas import (
 
 def test_version_and_cli() -> None:
     """Verify initial semantic version and clean zero-argument CLI execution."""
-    assert __version__ == "0.1.0"
+    assert __version__ == "0.1.1"
     assert run([]) == 0
 
 
