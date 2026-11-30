@@ -52,7 +52,7 @@ Reference & Project
       .. rubric:: Scholarly Apparatus
 
       * :doc:`People <people/index>` — Profiles of Posamentier, Lehmann, Ana Lúcia Braz Dias, and referenced geometers
-      * :doc:`Bibliography <bibliography>` — Primary 2011 edition, triangle monographs, and historical sources
+      * :doc:`Bibliography </bibliography/index>` — Primary 2011 edition, triangle monographs, and historical sources
       * :doc:`Glossary <glossary>` — Definitions of golden cuboids, Mascheroni constructions, and geometric invariants
 
    .. container:: home-col
@@ -70,7 +70,7 @@ Reference & Project
    catalog/index
    about/index
    people/index
-   bibliography
+   bibliography/index
    usage/index
    demos/index
    todos/index
