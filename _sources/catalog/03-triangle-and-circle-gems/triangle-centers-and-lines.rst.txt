@@ -19,9 +19,9 @@ Exact 13–14–15 Heron Witness
 
 For :g:`A` :math:`=(0,0)`, :g:`B` :math:`=(14,0)`, :g:`C` :math:`=(5,12)` (sides :math:`a=13, b=15, c=14`, area :math:`K=84`, semiperimeter :math:`s=21`):
 
-- **Incenter** :g:`I` (:doc:`X(1) <etc:centers/c-00001-00019/index>`): :math:`(6, 4)`, inradius :math:`r = K/s = 4` (:ref:`Euclid IV.4 <elements:iv.4>`).
+- **Incenter** :g:`I` (:doc:`X(1) <etc:centers/c-00001-00019/index>`): :math:`(6, 4)`, inradius :math:`r = K/s = 4` (:ref:`Euclid IV.4 <euclid:iv.4>`).
 - **Centroid** :g:`G` (:doc:`X(2) <etc:centers/c-00001-00019/index>`): :math:`(19/3, 4)`.
-- **Circumcenter** :g:`O` (:doc:`X(3) <etc:centers/c-00001-00019/index>`): :math:`(7, 33/8)`, circumradius :math:`R = abc/(4K) = 65/8` (:ref:`Euclid IV.5 <elements:iv.5>`).
+- **Circumcenter** :g:`O` (:doc:`X(3) <etc:centers/c-00001-00019/index>`): :math:`(7, 33/8)`, circumradius :math:`R = abc/(4K) = 65/8` (:ref:`Euclid IV.5 <euclid:iv.5>`).
 - **Orthocenter** :g:`H` (:doc:`X(4) <etc:centers/c-00001-00019/index>`): :math:`(5, 15/4)`.
 - **Nine-Point Center** :g:`N9` (:doc:`X(5) <etc:centers/c-00001-00019/index>`): :math:`(6, 63/16)`, nine-point radius :math:`R_9 = R/2 = 65/16`.
 

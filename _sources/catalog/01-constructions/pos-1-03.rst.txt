@@ -5,7 +5,7 @@
 POS-1.03 · 1x3 Three-Square Grid Angle Bisector Section
 =======================================================
 
-**Field:** :math:`Q(phi)` | **Classification:** **Net-New** | **Concordance:** Cousin of GC-03.04 · :ref:`Euclid VI.3 <elements:vi.3>`
+**Field:** :math:`Q(phi)` | **Classification:** **Net-New** | **Concordance:** Cousin of GC-03.04 · :ref:`Euclid VI.3 <euclid:vi.3>`
 
 .. enunciation::
 
@@ -32,7 +32,7 @@ Constructive Steps
 Exact Symbolic Proof & Certificate
 ----------------------------------
 
-By :ref:`Euclid VI.3 <elements:vi.3>`, :math:`|AP|/|PC| = |AB|/|BC| = 1/\sqrt{5}`. Since :math:`|AC|=2`, :math:`|AP| = 2/(1+\sqrt{5}) = 1/\phi`, while :math:`|PD| = 1 - 1/\phi = 1/\phi^2`, so :math:`|AP|/|PD| = \phi`.
+By :ref:`Euclid VI.3 <euclid:vi.3>`, :math:`|AP|/|PC| = |AB|/|BC| = 1/\sqrt{5}`. Since :math:`|AC|=2`, :math:`|AP| = 2/(1+\sqrt{5}) = 1/\phi`, while :math:`|PD| = 1 - 1/\phi = 1/\phi^2`, so :math:`|AP|/|PD| = \phi`.
 
 .. list-table:: Symbolic Certificate
    :widths: 30 70

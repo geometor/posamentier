@@ -5,7 +5,7 @@
 POS-1.05 · Unit Square Extended-Side Semicircle Through Opposite Vertex
 =======================================================================
 
-**Field:** :math:`Q(phi)` | **Classification:** **Variant** | **Concordance:** GC-01.01 · :ref:`Euclid III.31 <elements:iii.31>`, :ref:`VI.8 <elements:vi.8>`
+**Field:** :math:`Q(phi)` | **Classification:** **Variant** | **Concordance:** GC-01.01 · :ref:`Euclid III.31 <euclid:iii.31>`, :ref:`VI.8 <euclid:vi.8>`
 
 .. enunciation::
 

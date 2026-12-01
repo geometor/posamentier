@@ -2,6 +2,7 @@
 :order: 1
 :nav_title: I. 16 Golden Ratio Constructions
 :excerpt: Sixteen exact straightedge-and-compass and Mascheroni circle constructions of the Golden Ratio (POS-1.01 through POS-1.16) with calibrated .euclid-graphic SVGs.
+:card_image: pos-1-01.svg
 
 ======================================
 I. Sixteen Golden Ratio Constructions

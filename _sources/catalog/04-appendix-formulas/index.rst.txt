@@ -2,6 +2,7 @@
 :order: 4
 :nav_title: IV. Appendix of Formulas
 :excerpt: Exact symbolic SymPy and LaTeX Appendix of Formulas for the Golden Ratio, Fibonacci/Lucas identities, Triangle Centers & Circles, and Classical Geometric Theorems.
+:card_image: catalog/02-golden-figures-and-facts/pos-5-01.svg
 
 ========================
 IV. Appendix of Formulas

@@ -28,7 +28,7 @@ Key Features
 
       **16-Construction Equivalence Matrix**
 
-      Compares every golden-section construction side-by-side—distinguishing classical equivalents of Euclid II.11 and VI.30 from net-new circle-and-grid constructions.
+      Compares every golden-section construction side-by-side—distinguishing classical equivalents of :ref:`Euclid II.11 <euclid:ii.11>` and :ref:`VI.30 <euclid:vi.30>` from net-new circle-and-grid constructions.
 
    .. container:: home-feature-card
 
