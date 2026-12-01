@@ -12,7 +12,7 @@ from .constructions import (
 )
 from .svg import SvgHighlight, export_svg, render_model_svg
 
-__version__ = "0.1.1"
+__version__ = "0.1.2"
 
 __all__ = [
     "CONSTRUCTION_BUILDERS",

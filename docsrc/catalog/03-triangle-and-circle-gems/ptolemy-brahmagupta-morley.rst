@@ -5,7 +5,7 @@
 Ptolemy, Brahmagupta & Morley's Trisector Theorem
 =================================================
 
-**Cross-Links:** :doc:`ETC Centers X(351)–X(400) <etc:centers/c-00351-00400/index>` · :ref:`Euclid III.22 <elements:iii.22>` · :func:`~geometor.posamentier.formulas.verify_ptolemy_cyclic_quad`
+**Cross-Links:** :doc:`ETC Centers X(351)–X(400) <etc:centers/c-00351-00400/index>` · :ref:`Euclid III.22 <euclid:iii.22>` · :func:`~geometor.posamentier.formulas.verify_ptolemy_cyclic_quad`
 
 1. **Ptolemy's First & Second Theorems (Cyclic Quadrilaterals)**:
    For a convex quadrilateral :math:`ABCD` with consecutive sides :math:`a, b, c, d` and diagonals :math:`e = AC`, :math:`f = BD`, Ptolemy's inequality :math:`ac + bd \ge ef` holds with equality if and only if :math:`ABCD` is cyclic:

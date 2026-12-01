@@ -2,6 +2,7 @@
 :order: 2
 :nav_title: II. Golden Figures & Facts
 :excerpt: Geometric facts, algebraic properties, Kepler's triangle, golden figures, unexpected appearances, phyllotaxis, and fractals from Chapters 2–7 of The Glorious Golden Ratio.
+:card_image: kepler-triangle.svg
 
 ==========================================
 II. Golden Figures, Facts & Appearances

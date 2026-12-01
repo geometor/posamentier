@@ -24,7 +24,7 @@ Let :math:`\triangle ABC` have side lengths :math:`a, b, c`, semiperimeter :math
      - :math:`K = \sqrt{r \, r_a \, r_b \, r_c}`
    * - Circumradius (:math:`R`)
      - :math:`R = \frac{abc}{4K} = \frac{a}{2\sin A}`
-     - :ref:`Euclid IV.5 <elements:iv.5>`
+     - :ref:`Euclid IV.5 <euclid:iv.5>`
    * - Nine-Point Circle Radius (:math:`R_9`)
      - :math:`R_9 = \frac{R}{2}`
      - Tangent to incircle & excircles
@@ -39,7 +39,7 @@ Let :math:`\triangle ABC` have side lengths :math:`a, b, c`, semiperimeter :math
      - :math:`m_a^2 + m_b^2 + m_c^2 = \frac{3}{4}(a^2+b^2+c^2)`
    * - Angle Bisector Length (:math:`w_a`)
      - :math:`w_a = \frac{2bc}{b+c}\cos\frac{A}{2} = \sqrt{bc\left(1 - \frac{a^2}{(b+c)^2}\right)}`
-     - :ref:`Euclid VI.3 <elements:vi.3>`
+     - :ref:`Euclid VI.3 <euclid:vi.3>`
    * - Barycentric Coordinates
      - :math:`X(1) = (a:b:c), \; X(2) = (1:1:1), \; X(3) = (a^2(b^2+c^2-a^2):\dots)`
      - Cross-linked to ``geometor/etc``

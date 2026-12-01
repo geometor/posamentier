@@ -2,6 +2,7 @@
 :order: 3
 :nav_title: III. Triangle & Circle Gems
 :excerpt: Classical triangle centers, Euler line, Nine-Point Circle, Ceva, Menelaus, Stewart, Ptolemy, Brahmagupta, and Morley's trisector theorem cross-linked to elements and etc.
+:card_image: euler-nine-point.svg
 
 ====================================
 III. Triangle & Circle Geometry Gems

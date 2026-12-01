@@ -5,7 +5,7 @@
 Kepler's Golden Right Triangle (Ch. 2)
 ======================================
 
-**Historical Locus:** Chapter 2 (pp. 39–48) · **Cross-Links:** :ref:`Euclid I.47 <elements:i.47>`, :ref:`Euclid II.11 <elements:ii.11>`
+**Historical Locus:** Chapter 2 (pp. 39–48) · **Cross-Links:** :ref:`Euclid I.47 <euclid:i.47>`, :ref:`Euclid II.11 <euclid:ii.11>`
 
 .. enunciation::
 
@@ -26,5 +26,5 @@ Place :g:`A` at :math:`(0, 0)` and :g:`B` at :math:`(\phi, 0)` on the diameter o
 Historical Audit
 ----------------
 
-- **Johannes Kepler's Two Treasures**: Kepler paired the Pythagorean Theorem (:ref:`Euclid I.47 <elements:i.47>`) and the Golden Section (:ref:`Euclid II.11 <elements:ii.11>`) into this unique right triangle whose sides form a geometric progression (:func:`~geometor.posamentier.formulas.verify_kepler_triangle`).
+- **Johannes Kepler's Two Treasures**: Kepler paired the Pythagorean Theorem (:ref:`Euclid I.47 <euclid:i.47>`) and the Golden Section (:ref:`Euclid II.11 <euclid:ii.11>`) into this unique right triangle whose sides form a geometric progression (:func:`~geometor.posamentier.formulas.verify_kepler_triangle`).
 - **Circle–Square Near-Quadrature**: A circle of radius :math:`r = \sqrt{\phi}` has circumference :math:`2\pi\sqrt{\phi} \approx 7.9923`, within :math:`0.1\%` of the perimeter :math:`4 \times 2 = 8` of a square of side :math:`2`, a classical geometric coincidence rather than an exact quadrature.
