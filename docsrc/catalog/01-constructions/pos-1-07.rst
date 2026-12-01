@@ -5,7 +5,7 @@
 POS-1.07 · 2:sqrt(5):sqrt(5) Isosceles Triangle Incircle Altitude Section
 =========================================================================
 
-**Field:** :math:`Q(phi)` | **Classification:** **Net-New** | **Concordance:** Cousin of GC-03.06 · :ref:`Euclid IV.4 <elements:iv.4>`
+**Field:** :math:`Q(phi)` | **Classification:** **Net-New** | **Concordance:** Cousin of GC-03.06 · :ref:`Euclid IV.4 <euclid:iv.4>`
 
 .. enunciation::
 

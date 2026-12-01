@@ -5,7 +5,7 @@
 Ceva, Menelaus, Stewart & Angle Bisectors
 =========================================
 
-**Cross-Links:** :ref:`Euclid VI.3 <elements:vi.3>` · :ref:`Euclid I.47 <elements:i.47>` · :func:`~geometor.posamentier.formulas.verify_stewart_theorem`
+**Cross-Links:** :ref:`Euclid VI.3 <euclid:vi.3>` · :ref:`Euclid I.47 <euclid:i.47>` · :func:`~geometor.posamentier.formulas.verify_stewart_theorem`
 
 1. **Ceva's Theorem (Cevian Concurrency)**:
    Given points :math:`D \in BC`, :math:`E \in CA`, :math:`F \in AB` on the sidelines of :math:`\triangle ABC`, the cevians :math:`AD, BE, CF` are concurrent (or parallel) if and only if the signed ratio product satisfies:
@@ -14,7 +14,7 @@ Ceva, Menelaus, Stewart & Angle Bisectors
 
       \frac{BD}{DC} \cdot \frac{CE}{EA} \cdot \frac{AF}{FB} = +1.
 
-   Special cases include medians (:math:`X(2)`), internal angle bisectors (:math:`X(1)` via :ref:`Euclid VI.3 <elements:vi.3>`), altitudes (:math:`X(4)`), Gergonne point (:math:`X(7)`), and Nagel point (:math:`X(8)`).
+   Special cases include medians (:math:`X(2)`), internal angle bisectors (:math:`X(1)` via :ref:`Euclid VI.3 <euclid:vi.3>`), altitudes (:math:`X(4)`), Gergonne point (:math:`X(7)`), and Nagel point (:math:`X(8)`).
 
 2. **Menelaus's Theorem (Transversal Collinearity)**:
    Points :math:`D \in BC`, :math:`E \in CA`, :math:`F \in AB` (not vertices) are collinear on a transversal line if and only if the signed ratio product satisfies:

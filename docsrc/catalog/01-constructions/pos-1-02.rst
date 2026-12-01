@@ -5,7 +5,7 @@
 POS-1.02 · 1:2:sqrt(5) Right-Triangle Hypotenuse Arc Transfer
 =============================================================
 
-**Field:** :math:`Q(phi)` | **Classification:** **Equivalent** | **Concordance:** GC-01.02 · KNOTT-1.1 · HUNT-02.02 · :ref:`Euclid VI.30 <elements:vi.30>`
+**Field:** :math:`Q(phi)` | **Classification:** **Equivalent** | **Concordance:** GC-01.02 · KNOTT-1.1 · HUNT-02.02 · :ref:`Euclid VI.30 <euclid:vi.30>`
 
 .. enunciation::
 

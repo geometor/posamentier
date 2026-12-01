@@ -5,7 +5,7 @@
 POS-1.09 · Circle Unit Chord & Equal External Tangent Secant Cut
 ================================================================
 
-**Field:** :math:`Q(phi)` | **Classification:** **Net-New** | **Concordance:** Dual of GC-06.01 · :ref:`Euclid III.36 <elements:iii.36>`
+**Field:** :math:`Q(phi)` | **Classification:** **Net-New** | **Concordance:** Dual of GC-06.01 · :ref:`Euclid III.36 <euclid:iii.36>`
 
 .. enunciation::
 
@@ -32,7 +32,7 @@ Constructive Steps
 Exact Symbolic Proof & Certificate
 ----------------------------------
 
-By :ref:`Tangent–Secant Power (Euclid III.36) <elements:iii.36>`, :math:`|PA|(|PA| + |AB|) = |PT|^2 = 1`. With :math:`|AB|=1`, :math:`|PA| = 1/\phi`, so :math:`|AB|/|PA| = \phi`.
+By :ref:`Tangent–Secant Power (Euclid III.36) <euclid:iii.36>`, :math:`|PA|(|PA| + |AB|) = |PT|^2 = 1`. With :math:`|AB|=1`, :math:`|PA| = 1/\phi`, so :math:`|AB|/|PA| = \phi`.
 
 .. list-table:: Symbolic Certificate
    :widths: 30 70
