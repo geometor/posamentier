@@ -3,7 +3,6 @@
 :year: 2012
 :era: 17 U.S.C. § 102(b) Catalog
 :languages: English
-:site_url: https://geometor.github.io/posamentier/
 :excerpt: Independent SymPy catalog cross-referencing Posamentier & Lehmann's golden ratio problems.
 :description: Independent SymPy catalog cross-referencing Posamentier & Lehmann's golden ratio problems.
 :citation_key: posamentier_2012_prometheus
