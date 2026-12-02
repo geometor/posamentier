@@ -876,7 +876,8 @@
       "title": "Sources",
       "url": "https://geometor.github.io/posamentier/sources/",
       "kicker": "GEOMETOR • posamentier",
-      "description_source": "empty",
+      "description": "This codex organizes The Glorious Golden Ratio — Mathematical Catalog & Concordance into exact, verifiable geometric constructions and structured scholarly entries.",
+      "description_source": "fallback",
       "emblem": "https://geometor.github.io/posamentier/_static/medallion.svg",
       "image_alt": "Sources",
       "labels": [
@@ -900,7 +901,6 @@
         "year_sort": 2012,
         "year_display": "2012",
         "era": "17 U.S.C. § 102(b) Catalog",
-        "site_url": "https://geometor.github.io/posamentier/",
         "languages": [
           "English"
         ]
