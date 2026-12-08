@@ -12,6 +12,7 @@
 :kicker: Prometheus Books · 2011 · 4 Collections · 16+ Exact Constructions
 :description: Atomic golden-ratio constructions (POS-1.01–POS-1.16), Kepler's 1:√φ:φ triangle, golden cuboids, classical triangle gems, and exact symbolic formulas.
 :card_image: catalog/01-constructions/pos-1-01.svg
+:media_style: vector
 
 .. _posamentier-catalog:
 

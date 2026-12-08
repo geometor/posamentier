@@ -580,6 +580,7 @@
       "emblem": "https://geometor.github.io/posamentier/_static/medallion.svg",
       "image": "https://geometor.github.io/posamentier/catalog/01-constructions/pos-1-01.svg",
       "image_alt": "Mathematical Catalog",
+      "media_style": "vector",
       "facets": {
         "author": "Alfred S. Posamentier & Ingmar Lehmann · Exact Synthesis by GEOMETOR",
         "year": "2011",
