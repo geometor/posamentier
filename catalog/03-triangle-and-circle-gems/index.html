@@ -31,9 +31,9 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=ea5fcf70" />
-  <link rel="stylesheet" type="text/css" href="../../_static/css/styles.css?v=7a4e6df1" />
+  <link rel="stylesheet" type="text/css" href="../../_static/css/styles.css?v=89b465f5" />
   <link rel="stylesheet" type="text/css" href="../../_static/graphviz.css?v=4ae1632d" />
-  <link rel="stylesheet" type="text/css" href="../../_static/css/geometor-svg.css?v=3b7c6bb1" />
+  <link rel="stylesheet" type="text/css" href="../../_static/css/geometor-svg.css?v=59938cd4" />
   <link rel="stylesheet" href="../../_static/css/print.css" type="text/css" media="print" />
   <link rel="icon" href="../../_static/favicon.ico" />
 </head>
@@ -228,7 +228,7 @@
             <section class="card-main">
               <header class="card-header">
                 <div class="card-header-text">
-                  <h2 class="card-title"><a href="triangle-centers-and-lines.html">Triangle Centers, Euler Line & Nine-Point Circle</a></h2>
+                  <h2 class="card-title"><a href="triangle-centers-and-lines.html">Triangle Centers, Euler Line &amp; Nine-Point Circle</a></h2>
                 </div>
               </header>
               <div class="card-body collection-directory-excerpt">
@@ -250,10 +250,108 @@
                  data-era=""
                  data-search="Ceva, Menelaus, Stewart &amp; Angle Bisectors Ceva’s concurrency theorem, Menelaus’s collinearity theorem, Stewart’s cevian length theorem, and the Angle Bisector Theorem.">
           <div class="content card-inner">
+            <figure class="card-media excerpt-svg">
+              <a href="ceva-menelaus-stewart.html" aria-label="III. Triangle &amp; Circle Geometry Gems">
+                <svg class="euclid-graphic euclid-thumbnail" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 480" data-graphic-id="euler-nine-point" role="img" aria-label="Euler Line &amp; Nine-Point Circle on 13-14-15 Triangle" width="680" height="480" data-svg-scope="s-942ee3c8">
+          <style>
+            svg[data-svg-scope="s-942ee3c8"] { font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif }
+            svg[data-svg-scope="s-942ee3c8"] .geom-circle.conic-curve { fill: none; stroke: #0284c7; stroke-width: 1.85; stroke-opacity: 0.82 }
+            svg[data-svg-scope="s-942ee3c8"] .geom-circle.aux-circle { fill: none; stroke: #0369a1; stroke-width: 1.35; stroke-dasharray: 5 3.5; stroke-opacity: 0.62 }
+            svg[data-svg-scope="s-942ee3c8"] .geom-circle.golden-circle { fill: none; stroke: #d4af37; stroke-width: 2.35; stroke-opacity: 0.92 }
+            svg[data-svg-scope="s-942ee3c8"] .geom-polygon.poly-shape { fill: #0284c7; fill-opacity: 0.07; stroke: #334155; stroke-width: 1.85; stroke-linejoin: round }
+            svg[data-svg-scope="s-942ee3c8"] .geom-polygon.golden-poly { fill: #d4af37; fill-opacity: 0.11; stroke: #d4af37; stroke-width: 2.1; stroke-linejoin: round }
+            svg[data-svg-scope="s-942ee3c8"] .geom-line { fill: none; stroke: #475569; stroke-width: 1.45; stroke-linecap: round; stroke-opacity: 0.72 }
+            svg[data-svg-scope="s-942ee3c8"] .geom-line.aux-line { fill: none; stroke: #64748b; stroke-width: 1.2; stroke-dasharray: 5 3.5; stroke-opacity: 0.58 }
+            svg[data-svg-scope="s-942ee3c8"] .geom-segment.struct-segment { fill: none; stroke: #334155; stroke-width: 1.95; stroke-linecap: round; stroke-opacity: 0.88 }
+            svg[data-svg-scope="s-942ee3c8"] .geom-segment.aux-segment { fill: none; stroke: #64748b; stroke-width: 1.35; stroke-dasharray: 4.5 3; stroke-linecap: round; stroke-opacity: 0.68 }
+            svg[data-svg-scope="s-942ee3c8"] .geom-segment.golden-major-glow { fill: none; stroke: #d4af37; stroke-opacity: 0.28; stroke-width: 9.5; stroke-linecap: round; pointer-events: none }
+            svg[data-svg-scope="s-942ee3c8"] .geom-segment.golden-major { fill: none; stroke: #d4af37; color: #78350f; stroke-width: 4.3; stroke-linecap: round }
+            svg[data-svg-scope="s-942ee3c8"] .geom-segment.golden-minor { fill: none; stroke: #c2410c; color: #7c2d12; stroke-width: 3.7; stroke-linecap: round }
+            svg[data-svg-scope="s-942ee3c8"] .geom-overlay { fill: none; stroke: none; stroke-width: 10; stroke-linecap: round; opacity: 0; pointer-events: none }
+            svg[data-svg-scope="s-942ee3c8"] .geom-point { fill: #0369a1; stroke: #fafaf9; stroke-width: 1.5 }
+            svg[data-svg-scope="s-942ee3c8"] .geom-point.given-point { fill: #0f172a }
+            svg[data-svg-scope="s-942ee3c8"] .geom-point.golden-point { fill: #d4af37; stroke: #1c1917; stroke-width: 1.7 }
+            svg[data-svg-scope="s-942ee3c8"] .geom-point-halo { fill: none; stroke: #d4af37; stroke-opacity: 0.55; stroke-width: 1.8; pointer-events: none }
+            svg[data-svg-scope="s-942ee3c8"] .geom-label { fill: #1c1917; font-size: 13.5px; font-weight: 600; paint-order: stroke fill; stroke: #fafaf9; stroke-opacity: 0.92; stroke-width: 3.6px; stroke-linejoin: round; user-select: none }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-942ee3c8"] .geom-circle.conic-curve { stroke: #38bdf8 }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-942ee3c8"] .geom-circle.aux-circle { stroke: #7dd3fc }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-942ee3c8"] .geom-circle.golden-circle { stroke: #f5c542 }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-942ee3c8"] .geom-polygon.poly-shape { fill: #38bdf8; stroke: #cbd5e1 }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-942ee3c8"] .geom-polygon.golden-poly { fill: #f5c542; stroke: #f5c542 }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-942ee3c8"] .geom-line { stroke: #94a3b8 }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-942ee3c8"] .geom-line.aux-line { stroke: #64748b }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-942ee3c8"] .geom-segment.struct-segment { stroke: #cbd5e1 }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-942ee3c8"] .geom-segment.aux-segment { stroke: #64748b }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-942ee3c8"] .geom-segment.golden-major-glow { stroke: #f5c542; stroke-opacity: 0.32 }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-942ee3c8"] .geom-segment.golden-major { stroke: #f5c542; color: #fef3c7 }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-942ee3c8"] .geom-segment.golden-minor { stroke: #fb923c; color: #ffedd5 }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-942ee3c8"] .geom-point { fill: #38bdf8; stroke: #141417 }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-942ee3c8"] .geom-point.given-point { fill: #e2e8f0 }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-942ee3c8"] .geom-point.golden-point { fill: #f5c542; stroke: #141417 }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-942ee3c8"] .geom-point-halo { stroke: #f5c542 }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-942ee3c8"] .geom-label { fill: #f4f4f5; stroke: #141417 }
+          </style>
+          <title>Euler Line &amp; Nine-Point Circle on 13-14-15 Triangle</title>
+          <defs>
+            <marker markerUnits="userSpaceOnUse" viewBox="-5 -8 10 16" markerWidth="10" markerHeight="16" orient="auto">
+              <line x1="0" y1="-6.2" x2="0" y2="6.2" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" />
+            </marker>
+            <marker markerUnits="userSpaceOnUse" viewBox="-7 -8 14 16" markerWidth="14" markerHeight="16" orient="auto">
+              <line x1="-2.4" y1="-6.2" x2="-2.4" y2="6.2" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" />
+              <line x1="2.4" y1="-6.2" x2="2.4" y2="6.2" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" />
+            </marker>
+            <marker markerUnits="userSpaceOnUse" viewBox="-9 -8 18 16" markerWidth="18" markerHeight="16" orient="auto">
+              <line x1="-4.4" y1="-6.2" x2="-4.4" y2="6.2" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" />
+              <line x1="0" y1="-6.2" x2="0" y2="6.2" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" />
+              <line x1="4.4" y1="-6.2" x2="4.4" y2="6.2" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" />
+            </marker>
+          </defs>
+          <g>
+            <g>
+              <circle class="geom-circle aux-circle" cx="340" cy="240" r="170.69" fill="none"><title>cO</title></circle>
+              <circle class="geom-circle aux-circle" cx="318.99" cy="242.63" r="84.03" fill="none"><title>cI</title></circle>
+              <circle class="geom-circle golden-circle" cx="318.99" cy="243.94" r="85.34" fill="none"><title>cN9</title></circle>
+              <polygon class="geom-polygon poly-shape" points="192.94,326.66 487.06,326.66 297.98,74.56" />
+              <path class="geom-segment golden-major-glow" d="M 340 240 L 318.99 243.94 L 297.98 247.88" fill="none" />
+              <path class="geom-segment golden-major" d="M 340 240 L 318.99 243.94 L 297.98 247.88" fill="none" />
+            </g>
+            <g>
+              <circle class="geom-point given-point" cx="192.94" cy="326.66" r="3.6"><title>A</title></circle>
+              <circle class="geom-point given-point" cx="487.06" cy="326.66" r="3.6"><title>B</title></circle>
+              <circle class="geom-point given-point" cx="297.98" cy="74.56" r="3.6"><title>C</title></circle>
+              <circle class="geom-point-halo" cx="318.99" cy="242.63" r="7.5" />
+              <circle class="geom-point golden-point" cx="318.99" cy="242.63" r="4.4"><title>I</title></circle>
+              <circle class="geom-point" cx="318.99" cy="326.66" r="3.6"><title>T</title></circle>
+              <circle class="geom-point-halo" cx="325.99" cy="242.63" r="7.5" />
+              <circle class="geom-point golden-point" cx="325.99" cy="242.63" r="4.4"><title>G</title></circle>
+              <circle class="geom-point-halo" cx="297.98" cy="247.88" r="7.5" />
+              <circle class="geom-point golden-point" cx="297.98" cy="247.88" r="4.4"><title>H</title></circle>
+              <circle class="geom-point-halo" cx="340" cy="240" r="7.5" />
+              <circle class="geom-point golden-point" cx="340" cy="240" r="4.4"><title>O</title></circle>
+              <circle class="geom-point-halo" cx="318.99" cy="243.94" r="7.5" />
+              <circle class="geom-point golden-point" cx="318.99" cy="243.94" r="4.4"><title>N9</title></circle>
+              <circle class="geom-point" cx="340" cy="326.66" r="3.6"><title>D</title></circle>
+            </g>
+            <g>
+              <text class="geom-label" x="181.74" y="337.26" text-anchor="middle">A</text>
+              <text class="geom-label" x="498.26" y="337.26" text-anchor="middle">B</text>
+              <text class="geom-label" x="294.78" y="65.96" text-anchor="middle">C</text>
+              <text class="geom-label" x="306.09" y="248.24" text-anchor="middle">I</text>
+              <text class="geom-label" x="315.93" y="343.29" text-anchor="middle">T</text>
+              <text class="geom-label" x="313.22" y="249.02" text-anchor="middle">G</text>
+              <text class="geom-label" x="285.21" y="254.27" text-anchor="middle">H</text>
+              <text class="geom-label" x="340" y="244" text-anchor="middle">O</text>
+              <text class="geom-label" x="306.21" y="250.33" text-anchor="middle">N9</text>
+              <text class="geom-label" x="340" y="343.66" text-anchor="middle">D</text>
+            </g>
+          </g>
+        </svg>
+              </a>
+            </figure>
             <section class="card-main">
               <header class="card-header">
                 <div class="card-header-text">
-                  <h2 class="card-title"><a href="ceva-menelaus-stewart.html">Ceva, Menelaus, Stewart & Angle Bisectors</a></h2>
+                  <h2 class="card-title"><a href="ceva-menelaus-stewart.html">Ceva, Menelaus, Stewart &amp; Angle Bisectors</a></h2>
                 </div>
               </header>
               <div class="card-body collection-directory-excerpt">
@@ -275,10 +373,108 @@
                  data-era=""
                  data-search="Ptolemy, Brahmagupta &amp; Morley’s Trisector Theorem Ptolemy’s First and Second Theorems, Brahmagupta’s cyclic quadrilateral area, Parameshvara’s circumradius, and Morley’s Trisector Theorem.">
           <div class="content card-inner">
+            <figure class="card-media excerpt-svg">
+              <a href="ptolemy-brahmagupta-morley.html" aria-label="III. Triangle &amp; Circle Geometry Gems">
+                <svg class="euclid-graphic euclid-thumbnail" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 480" data-graphic-id="euler-nine-point" role="img" aria-label="Euler Line &amp; Nine-Point Circle on 13-14-15 Triangle" width="680" height="480" data-svg-scope="s-942ee3c8">
+          <style>
+            svg[data-svg-scope="s-942ee3c8"] { font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif }
+            svg[data-svg-scope="s-942ee3c8"] .geom-circle.conic-curve { fill: none; stroke: #0284c7; stroke-width: 1.85; stroke-opacity: 0.82 }
+            svg[data-svg-scope="s-942ee3c8"] .geom-circle.aux-circle { fill: none; stroke: #0369a1; stroke-width: 1.35; stroke-dasharray: 5 3.5; stroke-opacity: 0.62 }
+            svg[data-svg-scope="s-942ee3c8"] .geom-circle.golden-circle { fill: none; stroke: #d4af37; stroke-width: 2.35; stroke-opacity: 0.92 }
+            svg[data-svg-scope="s-942ee3c8"] .geom-polygon.poly-shape { fill: #0284c7; fill-opacity: 0.07; stroke: #334155; stroke-width: 1.85; stroke-linejoin: round }
+            svg[data-svg-scope="s-942ee3c8"] .geom-polygon.golden-poly { fill: #d4af37; fill-opacity: 0.11; stroke: #d4af37; stroke-width: 2.1; stroke-linejoin: round }
+            svg[data-svg-scope="s-942ee3c8"] .geom-line { fill: none; stroke: #475569; stroke-width: 1.45; stroke-linecap: round; stroke-opacity: 0.72 }
+            svg[data-svg-scope="s-942ee3c8"] .geom-line.aux-line { fill: none; stroke: #64748b; stroke-width: 1.2; stroke-dasharray: 5 3.5; stroke-opacity: 0.58 }
+            svg[data-svg-scope="s-942ee3c8"] .geom-segment.struct-segment { fill: none; stroke: #334155; stroke-width: 1.95; stroke-linecap: round; stroke-opacity: 0.88 }
+            svg[data-svg-scope="s-942ee3c8"] .geom-segment.aux-segment { fill: none; stroke: #64748b; stroke-width: 1.35; stroke-dasharray: 4.5 3; stroke-linecap: round; stroke-opacity: 0.68 }
+            svg[data-svg-scope="s-942ee3c8"] .geom-segment.golden-major-glow { fill: none; stroke: #d4af37; stroke-opacity: 0.28; stroke-width: 9.5; stroke-linecap: round; pointer-events: none }
+            svg[data-svg-scope="s-942ee3c8"] .geom-segment.golden-major { fill: none; stroke: #d4af37; color: #78350f; stroke-width: 4.3; stroke-linecap: round }
+            svg[data-svg-scope="s-942ee3c8"] .geom-segment.golden-minor { fill: none; stroke: #c2410c; color: #7c2d12; stroke-width: 3.7; stroke-linecap: round }
+            svg[data-svg-scope="s-942ee3c8"] .geom-overlay { fill: none; stroke: none; stroke-width: 10; stroke-linecap: round; opacity: 0; pointer-events: none }
+            svg[data-svg-scope="s-942ee3c8"] .geom-point { fill: #0369a1; stroke: #fafaf9; stroke-width: 1.5 }
+            svg[data-svg-scope="s-942ee3c8"] .geom-point.given-point { fill: #0f172a }
+            svg[data-svg-scope="s-942ee3c8"] .geom-point.golden-point { fill: #d4af37; stroke: #1c1917; stroke-width: 1.7 }
+            svg[data-svg-scope="s-942ee3c8"] .geom-point-halo { fill: none; stroke: #d4af37; stroke-opacity: 0.55; stroke-width: 1.8; pointer-events: none }
+            svg[data-svg-scope="s-942ee3c8"] .geom-label { fill: #1c1917; font-size: 13.5px; font-weight: 600; paint-order: stroke fill; stroke: #fafaf9; stroke-opacity: 0.92; stroke-width: 3.6px; stroke-linejoin: round; user-select: none }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-942ee3c8"] .geom-circle.conic-curve { stroke: #38bdf8 }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-942ee3c8"] .geom-circle.aux-circle { stroke: #7dd3fc }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-942ee3c8"] .geom-circle.golden-circle { stroke: #f5c542 }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-942ee3c8"] .geom-polygon.poly-shape { fill: #38bdf8; stroke: #cbd5e1 }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-942ee3c8"] .geom-polygon.golden-poly { fill: #f5c542; stroke: #f5c542 }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-942ee3c8"] .geom-line { stroke: #94a3b8 }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-942ee3c8"] .geom-line.aux-line { stroke: #64748b }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-942ee3c8"] .geom-segment.struct-segment { stroke: #cbd5e1 }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-942ee3c8"] .geom-segment.aux-segment { stroke: #64748b }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-942ee3c8"] .geom-segment.golden-major-glow { stroke: #f5c542; stroke-opacity: 0.32 }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-942ee3c8"] .geom-segment.golden-major { stroke: #f5c542; color: #fef3c7 }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-942ee3c8"] .geom-segment.golden-minor { stroke: #fb923c; color: #ffedd5 }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-942ee3c8"] .geom-point { fill: #38bdf8; stroke: #141417 }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-942ee3c8"] .geom-point.given-point { fill: #e2e8f0 }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-942ee3c8"] .geom-point.golden-point { fill: #f5c542; stroke: #141417 }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-942ee3c8"] .geom-point-halo { stroke: #f5c542 }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-942ee3c8"] .geom-label { fill: #f4f4f5; stroke: #141417 }
+          </style>
+          <title>Euler Line &amp; Nine-Point Circle on 13-14-15 Triangle</title>
+          <defs>
+            <marker markerUnits="userSpaceOnUse" viewBox="-5 -8 10 16" markerWidth="10" markerHeight="16" orient="auto">
+              <line x1="0" y1="-6.2" x2="0" y2="6.2" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" />
+            </marker>
+            <marker markerUnits="userSpaceOnUse" viewBox="-7 -8 14 16" markerWidth="14" markerHeight="16" orient="auto">
+              <line x1="-2.4" y1="-6.2" x2="-2.4" y2="6.2" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" />
+              <line x1="2.4" y1="-6.2" x2="2.4" y2="6.2" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" />
+            </marker>
+            <marker markerUnits="userSpaceOnUse" viewBox="-9 -8 18 16" markerWidth="18" markerHeight="16" orient="auto">
+              <line x1="-4.4" y1="-6.2" x2="-4.4" y2="6.2" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" />
+              <line x1="0" y1="-6.2" x2="0" y2="6.2" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" />
+              <line x1="4.4" y1="-6.2" x2="4.4" y2="6.2" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" />
+            </marker>
+          </defs>
+          <g>
+            <g>
+              <circle class="geom-circle aux-circle" cx="340" cy="240" r="170.69" fill="none"><title>cO</title></circle>
+              <circle class="geom-circle aux-circle" cx="318.99" cy="242.63" r="84.03" fill="none"><title>cI</title></circle>
+              <circle class="geom-circle golden-circle" cx="318.99" cy="243.94" r="85.34" fill="none"><title>cN9</title></circle>
+              <polygon class="geom-polygon poly-shape" points="192.94,326.66 487.06,326.66 297.98,74.56" />
+              <path class="geom-segment golden-major-glow" d="M 340 240 L 318.99 243.94 L 297.98 247.88" fill="none" />
+              <path class="geom-segment golden-major" d="M 340 240 L 318.99 243.94 L 297.98 247.88" fill="none" />
+            </g>
+            <g>
+              <circle class="geom-point given-point" cx="192.94" cy="326.66" r="3.6"><title>A</title></circle>
+              <circle class="geom-point given-point" cx="487.06" cy="326.66" r="3.6"><title>B</title></circle>
+              <circle class="geom-point given-point" cx="297.98" cy="74.56" r="3.6"><title>C</title></circle>
+              <circle class="geom-point-halo" cx="318.99" cy="242.63" r="7.5" />
+              <circle class="geom-point golden-point" cx="318.99" cy="242.63" r="4.4"><title>I</title></circle>
+              <circle class="geom-point" cx="318.99" cy="326.66" r="3.6"><title>T</title></circle>
+              <circle class="geom-point-halo" cx="325.99" cy="242.63" r="7.5" />
+              <circle class="geom-point golden-point" cx="325.99" cy="242.63" r="4.4"><title>G</title></circle>
+              <circle class="geom-point-halo" cx="297.98" cy="247.88" r="7.5" />
+              <circle class="geom-point golden-point" cx="297.98" cy="247.88" r="4.4"><title>H</title></circle>
+              <circle class="geom-point-halo" cx="340" cy="240" r="7.5" />
+              <circle class="geom-point golden-point" cx="340" cy="240" r="4.4"><title>O</title></circle>
+              <circle class="geom-point-halo" cx="318.99" cy="243.94" r="7.5" />
+              <circle class="geom-point golden-point" cx="318.99" cy="243.94" r="4.4"><title>N9</title></circle>
+              <circle class="geom-point" cx="340" cy="326.66" r="3.6"><title>D</title></circle>
+            </g>
+            <g>
+              <text class="geom-label" x="181.74" y="337.26" text-anchor="middle">A</text>
+              <text class="geom-label" x="498.26" y="337.26" text-anchor="middle">B</text>
+              <text class="geom-label" x="294.78" y="65.96" text-anchor="middle">C</text>
+              <text class="geom-label" x="306.09" y="248.24" text-anchor="middle">I</text>
+              <text class="geom-label" x="315.93" y="343.29" text-anchor="middle">T</text>
+              <text class="geom-label" x="313.22" y="249.02" text-anchor="middle">G</text>
+              <text class="geom-label" x="285.21" y="254.27" text-anchor="middle">H</text>
+              <text class="geom-label" x="340" y="244" text-anchor="middle">O</text>
+              <text class="geom-label" x="306.21" y="250.33" text-anchor="middle">N9</text>
+              <text class="geom-label" x="340" y="343.66" text-anchor="middle">D</text>
+            </g>
+          </g>
+        </svg>
+              </a>
+            </figure>
             <section class="card-main">
               <header class="card-header">
                 <div class="card-header-text">
-                  <h2 class="card-title"><a href="ptolemy-brahmagupta-morley.html">Ptolemy, Brahmagupta & Morley’s Trisector Theorem</a></h2>
+                  <h2 class="card-title"><a href="ptolemy-brahmagupta-morley.html">Ptolemy, Brahmagupta &amp; Morley’s Trisector Theorem</a></h2>
                 </div>
               </header>
               <div class="card-body collection-directory-excerpt">
@@ -426,7 +622,7 @@
   <script src="../../_static/js/geometor-stage.js?v=7baf8423"></script>
   <script src="../../_static/js/geometor_interactive.js?v=171809dd"></script>
   <script src="../../_static/js/margin_notes.js?v=b3cd3304"></script>
-  <script src="../../_static/js/book_outline.js?v=aca1ae7c"></script>
+  <script src="../../_static/js/book_outline.js?v=d1e92592"></script>
   <script src="../../_static/js/search_highlight.js"></script>
 
 </body>

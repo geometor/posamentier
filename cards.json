@@ -315,7 +315,8 @@
       "description": "Source Locus: Chapter 3 (pp. 49–80 · Proofs pp. 305–311) · Verifier: geometor.posamentier.formulas",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/posamentier/_static/medallion.svg",
-      "image_alt": "Numerical Value & Algebraic Properties (Ch. 3)"
+      "image": "https://geometor.github.io/posamentier/catalog/02-golden-figures-and-facts/kepler-triangle.svg",
+      "image_alt": "II. Golden Figures, Facts & Appearances"
     },
     "catalog/02-golden-figures-and-facts/golden-figures": {
       "id": "catalog/02-golden-figures-and-facts/golden-figures",
@@ -371,7 +372,8 @@
       "description": "Golden Angle phyllotaxis (Ch. 6) and self-similar Golden Fractal Tree and Sierpinski-Pentagon scaling factors (Ch. 7).",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/posamentier/_static/medallion.svg",
-      "image_alt": "The Plant Kingdom & Golden Fractals (Ch. 6 & Ch. 7)"
+      "image": "https://geometor.github.io/posamentier/catalog/02-golden-figures-and-facts/kepler-triangle.svg",
+      "image_alt": "II. Golden Figures, Facts & Appearances"
     },
     "catalog/02-golden-figures-and-facts/summary": {
       "id": "catalog/02-golden-figures-and-facts/summary",
@@ -416,7 +418,8 @@
       "description": "Ceva’s concurrency theorem, Menelaus’s collinearity theorem, Stewart’s cevian length theorem, and the Angle Bisector Theorem.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/posamentier/_static/medallion.svg",
-      "image_alt": "Ceva, Menelaus, Stewart & Angle Bisectors"
+      "image": "https://geometor.github.io/posamentier/catalog/03-triangle-and-circle-gems/euler-nine-point.svg",
+      "image_alt": "III. Triangle & Circle Geometry Gems"
     },
     "catalog/03-triangle-and-circle-gems/index": {
       "id": "catalog/03-triangle-and-circle-gems/index",
@@ -446,7 +449,8 @@
       "description": "Ptolemy’s First and Second Theorems, Brahmagupta’s cyclic quadrilateral area, Parameshvara’s circumradius, and Morley’s Trisector Theorem.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/posamentier/_static/medallion.svg",
-      "image_alt": "Ptolemy, Brahmagupta & Morley’s Trisector Theorem"
+      "image": "https://geometor.github.io/posamentier/catalog/03-triangle-and-circle-gems/euler-nine-point.svg",
+      "image_alt": "III. Triangle & Circle Geometry Gems"
     },
     "catalog/03-triangle-and-circle-gems/summary": {
       "id": "catalog/03-triangle-and-circle-gems/summary",
@@ -491,7 +495,8 @@
       "description": "Exact formulas for Ceva, Menelaus, Stewart, Ptolemy, Brahmagupta, Parameshvara, Morley, Kepler’s triangle, and the Golden Cuboid.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/posamentier/_static/medallion.svg",
-      "image_alt": "Appendix D · Classical Geometric Theorems & Solids"
+      "image": "https://geometor.github.io/posamentier/catalog/02-golden-figures-and-facts/pos-5-01.svg",
+      "image_alt": "IV. Appendix of Formulas"
     },
     "catalog/04-appendix-formulas/fibonacci-lucas-formulas": {
       "id": "catalog/04-appendix-formulas/fibonacci-lucas-formulas",
@@ -503,7 +508,8 @@
       "description": "Exact Binet, Lucas, Cassini, d’Ocagne, Catalan, Vajda, summation, Millin series, and Fibonacci-Pythagorean formulas.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/posamentier/_static/medallion.svg",
-      "image_alt": "Appendix B · Fibonacci & Lucas Identities"
+      "image": "https://geometor.github.io/posamentier/catalog/02-golden-figures-and-facts/pos-5-01.svg",
+      "image_alt": "IV. Appendix of Formulas"
     },
     "catalog/04-appendix-formulas/golden-ratio-formulas": {
       "id": "catalog/04-appendix-formulas/golden-ratio-formulas",
@@ -515,7 +521,8 @@
       "description": "Exact algebraic, radical, continued-fraction, power-linearization, and pentagonal trigonometric/spread formulas for phi.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/posamentier/_static/medallion.svg",
-      "image_alt": "Appendix A · Golden Ratio Formulas (\\phi)"
+      "image": "https://geometor.github.io/posamentier/catalog/02-golden-figures-and-facts/pos-5-01.svg",
+      "image_alt": "IV. Appendix of Formulas"
     },
     "catalog/04-appendix-formulas/index": {
       "id": "catalog/04-appendix-formulas/index",
@@ -565,7 +572,8 @@
       "description": "Exact formulas for Heron area, inradius, circumradius, exradii, Euler OI^2, Nine-Point Circle, medians, angle bisectors, and ETC coordinates.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/posamentier/_static/medallion.svg",
-      "image_alt": "Appendix C · Triangle Centers, Areas & Circles"
+      "image": "https://geometor.github.io/posamentier/catalog/02-golden-figures-and-facts/pos-5-01.svg",
+      "image_alt": "IV. Appendix of Formulas"
     },
     "catalog/index": {
       "id": "catalog/index",
